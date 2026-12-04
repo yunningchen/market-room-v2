@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:26:14+08:00",
+  "updated_at": "2026-12-04T09:09:54+08:00",
   "news": [
     {
       "market": "美股",
@@ -11,9 +11,16 @@
     {
       "market": "美股",
       "title": "美股收盤》AI股賣壓重！費半下挫2.59％ 台積電ADR跌逾2％ - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjZF9ndllUN1JSci1uSy14SXJ6YW9fSW9GQ3BQZHFISjBqX0RvbUdna3oyNW82d0s0N1FuS1JUOUNQSkgxdzlFcHJ4R2Q3RDdsYnlPaGVvNWNGbHMxRGVJ0gFkQVVfeXFMUG1PeU16SWx5VmtIM3Z1WGVWMUZVXzNVR2t0M1VVdURUZUFjdXJUa1E3NkE5Y1hHc3N2RmZwbEtGVXNOVm94bzdEU1JMZ2JTQy0ycGpCOEoxbjhLVjFjS3JHb19fbg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtT3lNeklseVZrSDN2dVhlVjFGVV8zVUdrdDNVVXVEVGVBY3VyVGtRNzZBOWNYR3NzdkZmcGxLRlVzTlZveG83RFNSTGdiU0MtMnBqQjhKMW44S1YxY0tyR29fX27SAWRBVV95cUxQbU95TXpJbHlWa0gzdnVYZVYxRlVfM1VHa3QzVVV1RFRlQWN1clRrUTc2QTljWEdzc3ZGZnBsS0ZVc05Wb3hvN0RTUkxnYlNDLTJwakI4SjFuOEtWMWNLckdvX19u?oc=5",
       "published": "2026-12-03T05:41+08:00",
       "publisher": "自由財經"
+    },
+    {
+      "market": "美股",
+      "title": "〈美股早盤〉AI股賣壓再起！輝達領跌科技股 標普與那指開低 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QdnhiQWM4RS1yR0FvRGM1eVZqOWtDTFhQazlQOFJCcE9QVk1hV1RxeWQ1cDRuWEJHeFdPSzRUR0hSSVJZV0hoT3V2NG1ueDA?oc=5",
+      "published": "2026-12-02T22:39+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "財報新聞",
@@ -121,13 +128,6 @@
       "publisher": "鉅亨網"
     },
     {
-      "market": "美股",
-      "title": "從Mag7到Lag7！美股七巨頭Q3獲利增速僅27%首輸大盤 四年來首見 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YZFY1WnI1MzZYQzBtMkR3RzFZMS12aVF2Q1YzOWNpNTROY0ptTGpXOE1nTTF6ZkJ1c0tiN0pOUU1RdTdLdUlnd29GVmJyS3c?oc=5",
-      "published": "2026-12-01T11:00+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
       "market": "財報新聞",
       "title": "【11/30美股盤後焦點】Google帶動科技股反彈，RBRK上修全年財測 - 口袋證券",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FREhLenItZExubDk2YWpYN2VTbTFwOGlQLXpLbjFlQWg3TUdzZVhHSzdFbkRkV0pFUTVMNm9oNzBidDNzRkhSU3pLVUV5THVsVTB2Nm41YVVOSW91LUh0enQ4ajVYQQ?oc=5",
@@ -161,6 +161,13 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB2X3JJVkJsVWozYkVSUG4zdmJSMG9YSmlJYmdjMEJfQXRnYnFaR2RLZzVUSUZWZDcxZHZMb29yR3VtMnRlc1poMHFyeGEtWVBCeERvdVhhNHVralMzdGpoS3hn0gFnQVVfeXFMTmJGNHdZYTkwNWRWRDdUVWFpM2JScXJRNlRnSloycEhYTXhBc2xkWXJ1RFZUa0g1eEdxcjZnS1k1LTE4X0xBbVJwTFhwQjVZaFpOTnNhdlppMENLVnZ4TTFfRFE2U3FFZw?oc=5",
       "published": "2026-12-01T07:22+08:00",
       "publisher": "世界新聞網"
+    },
+    {
+      "market": "美股",
+      "title": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘 - Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOcGR1Qmp1dmliOW5tM0x5MkdYV2d6dlpDcUpBblhScWcxdG91aVZKdWE4Q3ozdmNoQ0ZjY0g0T1JlampQVmYxU2g5ZldoZnc3V3JhRE5RdXZwOHZzTTNfb2pNLTl0Y3RIb19FdVZRYnBoSnI2d3hKVGFQM1h4SnJDcEx1ekhZZVlrVGlGa2VtOU9saWJuTEI1UkNrVEdHLUR3MS01NF83LXVjbW96VW5KU1VfWkhHRUZhVGFxd3dZVjdfNVU5RjBXaXhNeHFSUGRsYlNuRllmYTRaTlZaZVpEY01VckUzR3BhSHNvNXB5eDhvajhjRmc0UUNPT2FPc24tLWZaajlHTF9Ua082WUxjUl9QaV8zYWQzY1VXMDVFM25hblZSUU85Sm5DRFF1Yl9fRHVkc0pLZDBkTnR1VW9qTnpQN1JqbEpVRFIwV3ZqcGk1d2Zrd25YVldMelNqSlVsSHZMaklUdkFsQU5jQjQ3SE40R1c0Y29MbWpKQlpKVGEyMDFuMTNOd1IzY1VTQQ?oc=5",
+      "published": "2026-12-01T06:00+08:00",
+      "publisher": "Yahoo 財經"
     },
     {
       "market": "美股",
@@ -203,13 +210,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DaHZXbWxHcF9yUjJVLS1oS0lVQjV0Yjl2R2V3Qm9ob1FuVUhNaHBuaGNvZHRuWFM5SzQtRkZKSkwxSkFkSlJjYTlrVmR1YXpGb21qdE4wT1RTd9IBX0FVX3lxTE1QQTJEaHl6c1IydUt2dzdYUE1DYVhaaGh0ZENGRTNrQi1KcmFfYXBoejBXS2ZoU2hZUldNYjI0Y0JNOXQ2NzlPWlR2SUllNEpqU1NacmtLTnYydFlBaWhn?oc=5",
       "published": "2026-11-30T09:06+08:00",
       "publisher": "經濟日報"
-    },
-    {
-      "market": "美股",
-      "title": "美股波動加劇！市場緊盯非農就業數據與聯準會升息動向 | 民視新聞網 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb09mejdqb1kwcElOemxFVE42NldaYWR4QzVQSDlwbnRPTDROLXdhb21zOWd5VEVINC1nNUJjSXJ5dHNPbG1rQnlhN09DeWNNZWpxcFRObHJqM09LNDZ3SnZrQzJnSTd3NUxobkMyNWlTM0ZKOXI1MVN0ckoxcGthSXR6TQ?oc=5",
-      "published": "2026-11-29T23:46+08:00",
-      "publisher": "LINE TODAY"
     },
     {
       "market": "美股",
