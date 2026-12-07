@@ -1,12 +1,26 @@
 {
-  "updated_at": "2026-12-07T01:12:48+08:00",
+  "updated_at": "2026-12-07T12:47:11+08:00",
   "news": [
+    {
+      "market": "美股",
+      "title": "美股本週迎關鍵考驗聯準會決策與博通財報牽動反彈- 財經新聞 - PChome Online 新聞",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQd3lQY0dyREZYR0dBU1prdmJ6Nk54MlNjRC1IMEYyQ0d0RFQwME1qbU5ZQmRhM1E2dmNjMkc5OUQyLXltdS1YTnd4VU9Yem1ya3pRZVRsU2h0X3lid0tOYVI3Um5YNVVNNjhOMFYybEFMQmRrMFBfd2lkNzJfUTVacVA3RU1FYjRzWDk4Zg?oc=5",
+      "published": "2026-12-07T06:54+08:00",
+      "publisher": "PChome Online 新聞"
+    },
     {
       "market": "美股",
       "title": "Fed 12月升息幾乎成定局 一次升多少、明年升不升卻沒共識 華爾街可能過慮了？ | 國際焦點 | 國際 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jNU5jZThBOV9YeDJJeWtxZnJQQWVwUDllaXFDLW9Mcl9fZExtOWVIOTE1aU8yc2pJazFVTEdYS1RiVTFIbGh2RTRmeFVBRGZUdFJsbHpXVzkzQQ?oc=5",
       "published": "2026-12-06T18:59+08:00",
       "publisher": "經濟日報"
+    },
+    {
+      "market": "美股",
+      "title": "本周美股除了輝達動向及 Fed 會議以外 還要注意哪些變數？ | 經濟日報 - LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jalgxRWhuajZiVVBUWXF3Zl9ZTWhHTFRWal9NTWZlVGZRU3NXV0hoRjR1MXU0b28xRlB2b2lBZF9PQ1ctVjFDeUx2azIwTVFMNDZOTHN3?oc=5",
+      "published": "2026-12-06T17:12+08:00",
+      "publisher": "LINE TODAY"
     },
     {
       "market": "美股",
@@ -52,6 +66,13 @@
     },
     {
       "market": "美股",
+      "title": "輝達財報出狀況添利空……下周開盤前 五件值得留意的國際大事 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1cFJhWnhNcFhFRGxnS1pXUVRFeU1ocWlYOXI4RExhQjItRHpNdldvcHRpRjktTy1wcEFtdVhYY3l3ekdmZU0zbWZid09ZRmwxN0NhSENKSm0wNTBf0gFiQVVfeXFMT3pOYVlwWlFFUDVubTUzZHBkeVU1bWgtVnZKeFhMa2xEbDJLNUdMZTNQb3hlOWJDdG5OSzZCblIyMDVXRF91b0ZsSUVzeGZuVHFDNUlLaXdLUHFTdVEwQzU4dVE?oc=5",
+      "published": "2026-12-05T17:07+08:00",
+      "publisher": "經濟日報"
+    },
+    {
+      "market": "美股",
       "title": "【即時新聞】微軟(MSFT)表決AI資料中心風險，聯準會高達89%機率升息1碼！ - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLXlvbm9hQTVUQnhRU2pIR3dUcUF5Z2x4VlE0R3N2bS1oNnlhNVBpVDhfcnhSd3lnT1d5X21jZVdfWk10QUpfRk16SUdFeFVvSHQ3a0kxZ1N5TjFiVHFMS2dqX1BnWTRseG1GakdYbTZhb3ZJVHFlakR5ckM3R0FoSVB6NzRqUEpTMERLbkVwUWg?oc=5",
       "published": "2026-12-05T17:03+08:00",
@@ -87,6 +108,13 @@
     },
     {
       "market": "美股",
+      "title": "【12/4 美股盤後焦點】費半跌 6.40%，輝達延交季報 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nRmExeUY2em9hajZvT2EySHBkOXdyWTY3cDAxdnVoY2VrMkRQTEhCUXRnb0o0UURxa3FzRjRmTExWUTFfRkxxLUVCTzJVdDZqZFRlMTBsenVyVkMzbzJIMG5JeE1FQQ?oc=5",
+      "published": "2026-12-05T08:59+08:00",
+      "publisher": "口袋證券"
+    },
+    {
+      "market": "美股",
       "title": "輝達財報延期疊加升息陰影 美股反彈走勢面臨聯準會考驗 - 商傳媒",
       "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOMGdsSmpVcHByeFFocExOWTZaMUZad3VFZEl4SVNKZ2k4V2hGUFhzXzQ0QnVBTDFkdEJydVJPOU1SYi0xMkl3dHVkejFldWxmVU1MaDkwVWpHTVhYZGpEci1qYVktTU5ZOVo0Yk5Fd05Mbk5LQnZhWmhyMXNLaXdkM0hDSmdFWTVSTExvdXFldmpPYmZ6R2lsOGMyTHdGbzdNVGVENzFWMVdfSnJ3aXRSQlZ4NUVWMERHMmhTTmZQMUZpYV9aaEgyTTJuZ3JmalR2eDR6ZmJaS1hrSGY3ZnJldldZS0JXa2JPNWxVSzVxbksxcFo0a0R6UUZWTndPZVk3ZkhyZXBLLVJKRzFZNlZTbXZEYnlUd2QxZFVuNnpHU24tTXZYM3lYNlRFU2FsZFdJRjE0bkJ4UEJHT3lpZUZfeEtFMjd2VFRLcnptWk00aHFFV2EwQzlyYm1jTlF2ZEJJbnJRYU5QekVUZTZXNXM4LXlha2R6UThoZmpnamdJNFNNa3ZWSGJ2ellpSGljN2s?oc=5",
       "published": "2026-12-05T07:24+08:00",
@@ -101,17 +129,17 @@
     },
     {
       "market": "美股",
-      "title": "NVIDIA疑延報財報、CEO國會風暴引爆AI恐慌 華爾街猛跌 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHNJaV9rZEFpdmN6WktBcXlZTW5IRHZfMXlOaUZqVjd6U3dzY1RDS3FmOWUxckpjN0JNbG1yT1l4V0wtSVQyMGpBa1EzWEhVUzJ4Q2l0SHFEQWJTMGRJXzNPN1NzYjhPakdWVFFNdzU5aDBpWFdXME1WckFfYld1RTRfRUI5Rzl1ZHBac1lteDY2Mmxv?oc=5",
-      "published": "2026-12-05T06:09+08:00",
-      "publisher": "美股放大鏡"
-    },
-    {
-      "market": "美股",
       "title": "美股急挫！傳NVIDIA延報財報引爆AI疑慮，位元幣重挫破5萬美元 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd3pCbDVpTHRmdzBzM2J3RGUwUVlDUTJXSWd5UUc2Wm1nOFYzZlphTUxSdkYtWXpZNXBkUUxIaFdtaGIxdkpaUkNXQVYwenBEcGV3OVdXUGswd1pGSVFTdFdDVWlDWWZ1amlmQVMwdUFBbFVKT2EzWHZrS1JZMHdtejNRN2Jic3ppY1RGQ0J3?oc=5",
       "published": "2026-12-05T06:09+08:00",
       "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "美股",
+      "title": "NVIDIA疑延報財報、CEO國會風暴引爆AI恐慌 華爾街猛跌 - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaHNJaV9rZEFpdmN6WktBcXlZTW5IRHZfMXlOaUZqVjd6U3dzY1RDS3FmOWUxckpjN0JNbG1yT1l4V0wtSVQyMGpBa1EzWEhVUzJ4Q2l0SHFEQWJTMGRJXzNPN1NzYjhPakdWVFFNdzU5aDBpWFdXME1WckFfYld1RTRfRUI5Rzl1ZHBac1lteDY2Mmxv?oc=5",
+      "published": "2026-12-05T06:09+08:00",
+      "publisher": "美股放大鏡"
     },
     {
       "market": "美股",
@@ -131,7 +159,7 @@
       "market": "美股",
       "title": "輝達傳延交財報引爆AI隱憂 美股收黑那指重挫逾2% | 民視新聞網 - LINE TODAY",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQQzV6Z0V0ZWNzcjVGbGJOcHMwbXB6VFFtajd4NGg5SjFEM3VPVnkzY0t4bENBR3FUVDkyVHhoY29Db3lPcUlDOVFXeHQ5eWI0VUtIaGpn?oc=5",
-      "published": "2026-12-05T00:21+08:00",
+      "published": "2026-12-05T00:20+08:00",
       "publisher": "LINE TODAY"
     },
     {
@@ -170,18 +198,18 @@
       "publisher": "CMoney投資網誌"
     },
     {
-      "market": "美股",
-      "title": "美股一週展望／聯準會料升息1碼明年利率看點陣圖，博通財測檢驗AI需求 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqR2VfbGdFc3FDdUZsOVNkSnFRbDNpb1lCT0JtSU8tZVd4dmNHMUEyVHVyYkV1a3hMY2djWFNGQjJvY1N6RmtXSHQ4WHdtS00?oc=5",
-      "published": "2026-12-04T18:30+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
       "market": "台股",
       "title": "財經新聞週報｜本週台灣、世界財經新聞整理！重大新聞事件懶人包！ - StockFeel 股感",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRW9mY3VBYVNzMFRMYUU2aXdzRkF3QmJweEx6SEQ4d1VUbTVTRVhuM3JJZW5sT1A4bC1qcDdRRms1ci1qc181VDFxNnZGWEhUNkh0bVBXX0N3UUFHLWg4Y3dTWktBcVJFeUhBZ0pUTS1xNmNkdThVaHdZTHlBSVpGdGZrOGRXUnBIYmRYNWZ1bFFzYkwxcEYzanpXNkZHNTF6OGFnOEdJQmRxODYzT3IyS3dzRmJTTDN5bFNxX0o3ZHhiSEJ3VmlrSFhUUTZjeTh3OEhtcmRNQQ?oc=5",
       "published": "2026-12-04T16:00+08:00",
       "publisher": "StockFeel 股感"
+    },
+    {
+      "market": "台股",
+      "title": "華碩 | 2357.TW 股價走勢與即時報價 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12dXpzRWFvOXdlLUg2SFY3MlVMdTFOS2xOanQxQllsX2pnT1hyR0xfY0UxWEh2X3ItRmhSNEFYaVphUkljYmgyVTNta3BnXzVqeEQ1eA?oc=5",
+      "published": "2026-12-04T16:00+08:00",
+      "publisher": "BigGo 財經"
     },
     {
       "market": "台股",
@@ -199,10 +227,10 @@
     },
     {
       "market": "美股",
-      "title": "美股收盤》AI股賣壓重！費半下挫2.59％ 台積電ADR跌逾2％ - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtT3lNeklseVZrSDN2dVhlVjFGVV8zVUdrdDNVVXVEVGVBY3VyVGtRNzZBOWNYR3NzdkZmcGxLRlVzTlZveG83RFNSTGdiU0MtMnBqQjhKMW44S1YxY0tyR29fX27SAWRBVV95cUxQbU95TXpJbHlWa0gzdnVYZVYxRlVfM1VHa3QzVVV1RFRlQWN1clRrUTc2QTljWEdzc3ZGZnBsS0ZVc05Wb3hvN0RTUkxnYlNDLTJwakI4SjFuOEtWMWNLckdvX19u?oc=5",
-      "published": "2026-12-03T05:41+08:00",
-      "publisher": "自由財經"
+      "title": "美股收盤／AI 反彈熄火 輝達跌3% 資金轉向醫療股 道瓊漲322點 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51bUg3am5NSjQzV01ZRHlHeThZMHBOMzlIVktSREJMR3pFZzZETTZNSW1BN0paaGlfanBuS0d5ZVVYcGJocW90YnN6ekZhV211VnNENlJZWEl0YS030gFiQVVfeXFMT3ZNVHBTazNLSHhIQWxORUZULUVrM0FDZ0FRWmpiWDYxMm1Tc3pNUDUxcW5kMHdOOXljeW9oRzlBMkVtVC1CUk85MVRuMGhzZVgxZGlCakdLQkRIS1ZWWjJxb0E?oc=5",
+      "published": "2026-12-03T06:44+08:00",
+      "publisher": "經濟日報"
     },
     {
       "market": "台股",
@@ -240,6 +268,13 @@
       "publisher": "口袋證券"
     },
     {
+      "market": "台股",
+      "title": "韓國7.2兆韓元政策基金提前達標 聚焦AI與半導體 - 品傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mWFZsZkU2TlRCdUpKLWFfRnhUQlZHeXJIWXEySHM5VnozTk1VYzFySFFrSlBaVEdmaHhCZXktM0RtamJsYXZRdEcwelp1b0U?oc=5",
+      "published": "2026-12-02T10:56+08:00",
+      "publisher": "品傳媒"
+    },
+    {
       "market": "財報新聞",
       "title": "(3131)弘塑法說會 2026/11、弘塑財報、弘塑展望、弘塑財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YUkYwOTBjSDNEcjNQM2d6RzZqM05uZnBKRGNRS3JVOGk3cUhCY2tRMFluQ3BHbTlQSkJvd0kyMWp6N2ljS1I1Z0ZJS1lZNURCLW5MVDlVYTc1NG9TZkHSAWNBVV95cUxNUm0xc1dSN19nRTViY0RQS0ljWTMzdktOa1ZGUDhGc1gyVVRQQ3NUR2JPNVY5cmxYWC13SGVRWVBrcFNSRkpTMGVmM1lRTUQwTVNGalhUSTBKSGhQMXlkUXlHUjQ?oc=5",
@@ -252,13 +287,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hWjh5c0dXa0VFZlBFQmpoM285Q2FORG9ucDY5eWZHeEhweS1DcDFodFg2NkRUMkNaTXNPMkQ3VEZTQjM0YlJGeklrd0w3OE56ZkJYeXVRSHc1QdIBX0FVX3lxTE1JRTloUGZ4VF9kZmFNUG9HMVJKYjFnUGItSWlDNU01c3FxV250RTFNU1BRc1ZCQ241VWRTNjlhTXR3RzJKOHZENkE0TFlrZHBqc0h5UkptZ2ZWb2VndFZv?oc=5",
       "published": "2026-12-01T22:15+08:00",
       "publisher": "經濟日報"
-    },
-    {
-      "market": "美股",
-      "title": "【即時新聞】輝達(NVDA)黃仁勳復職帶動科技股反彈，AI估值與聯準會升息成市場焦點 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjN3S3ZjTURkd0hyV013UUZTM2U1dlY4VEk0aXNXN0FTbEVHMEFWYTdVblZHTkdZbHZzTXZObm54bFRYR3Z3QjJzVW1XNjFsaWJGRlVpOFlrb083VGFQOExzd09QNFN3QmNqSnBYczNHUVYxd251dXg1TmJNaEFDM19pRDhtUXlQOTZBc0s3c3c?oc=5",
-      "published": "2026-12-01T18:31+08:00",
-      "publisher": "CMoney投資網誌"
     },
     {
       "market": "美股",
@@ -290,13 +318,6 @@
     },
     {
       "market": "美股",
-      "title": "AI類股反彈回升　美國股市收漲 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pcF90S3J2eGNZd1loYTVnaFBySlQ0Vy1vSzRNcDA1NzJEUXpUWnpuNmkxcWpFVWVmV01TcUx1a1NoOS1BdmF3NzFuN3A3YmZiemJkMjFUV2hwLXJl0gFiQVVfeXFMUGRKNmRfLUpOdUs4NlRfOG9ac3FmcS1GVVVHVElLWkVQcGxwV1R2ZG52aUtRRG1STXJDek1fazEybHRMYW1IY1lrR3RIbzliRVdTeVlaRy0wV18xdnAzemRNeGc?oc=5",
-      "published": "2026-12-01T06:36+08:00",
-      "publisher": "經濟日報"
-    },
-    {
-      "market": "美股",
       "title": "AI股續揚　美股開高 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZd2N3YW1FRFhMM29ITmxKTmlqOEk1Q1E5QVMtMWctS0FlZlBNR3BoY01BVlU1WWZxdll2bzk4dUVsb2NBNkExcEhIOUNyRGVVOEpOZEtDZDROQ3lG0gFiQVVfeXFMUHhZQkg3djRuMERyX2syR0ZTTVZFZDhSSTcxTFpNTjFOTkZMMm5jdG5aNDRmaHFMQXBVRHB0TWJqX0lyMjRORTIwbkdrQmZNX3YtZnVEY2ItZXg5d0ljRGEzN3c?oc=5",
       "published": "2026-11-30T23:01+08:00",
@@ -310,24 +331,17 @@
       "publisher": "太報 TaiSounds"
     },
     {
+      "market": "財報新聞",
+      "title": "11/30 🚀【選舉落幕！台股強攻41000點，MACD翻紅，年底行情有機會啟動!!】 | 股市教練的貼文 - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9zR1dFU3RORXl2UXpTS1YwLVpJTE94cS13TGpEdDg0bkJBYnJUbllvU1hfR1NMNnhpVGJLWDBXTGRPZGhmWV9VdQ?oc=5",
+      "published": "2026-11-30T15:53+08:00",
+      "publisher": "鉅亨號"
+    },
+    {
       "market": "美股",
       "title": "除了關注黃仁勳出席美國國會聽證之外 美股還要注意哪些變數？ - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MZVVOcnctbnUwWXhQazJTYzVoVVJTVUgwekdPQWpoZTNfSVBoN3c3RkFMZUZuUV84YnFMalRvWFUzNTliUF93M0JKQ3habFdGTHNKamJabHFfdTYx0gFiQVVfeXFMT013WWhDRlprWU1VMEJRaHEtQkp0Um9rR0dwa2hZemU0bGVyblRCT2xHTzU2ZHpJT2l5WHBGMFhmcGJpZXdrbml2TXMyaXV2UnJwRWJ3SmpNNmlod2Zfdl9ZZFE?oc=5",
       "published": "2026-11-30T12:58+08:00",
-      "publisher": "經濟日報"
-    },
-    {
-      "market": "美股",
-      "title": "輝達財報亮眼卻跌不停，黃仁勳回歸能助攻？ 專家揭華爾街思路：軟體、資安成新主力 - 今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRmxiWGhLdlEyZmI0ZDI4UG9kOEtNN09jZ1dacWlvUHNLczVjMHhnaXB5QVRXamFoZjdJWjFMRzlnRUR3RzRVYmNwMGZlWXlLMHJ2eGt1cWpBLVFqQlBOdVRDLXAtZGR2bDhJZlZDUUtja2lySGlDdXhQQ291bEZKTA?oc=5",
-      "published": "2026-11-30T10:00+08:00",
-      "publisher": "今周刊"
-    },
-    {
-      "market": "美股",
-      "title": "AI 股買盤回流帶動亞股！韓股漲3.5% 日股升近2% 這波反彈能走多遠？ - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DaHZXbWxHcF9yUjJVLS1oS0lVQjV0Yjl2R2V3Qm9ob1FuVUhNaHBuaGNvZHRuWFM5SzQtRkZKSkwxSkFkSlJjYTlrVmR1YXpGb21qdE4wT1RTd9IBX0FVX3lxTE1QQTJEaHl6c1IydUt2dzdYUE1DYVhaaGh0ZENGRTNrQi1KcmFfYXBoejBXS2ZoU2hZUldNYjI0Y0JNOXQ2NzlPWlR2SUllNEpqU1NacmtLTnYydFlBaWhn?oc=5",
-      "published": "2026-11-30T09:06+08:00",
       "publisher": "經濟日報"
     }
   ],
@@ -429,6 +443,14 @@
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
+      "symbol": "4716",
+      "company": "大立",
+      "type": "台股法說會",
+      "datetime": "2026-12-07T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
       "symbol": "6462",
       "company": "神盾",
       "type": "台股法說會",
@@ -489,7 +511,7 @@
       "company": "逸昌",
       "type": "台股法說會",
       "datetime": "2026-12-07T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -649,7 +671,7 @@
       "company": "宸曜",
       "type": "台股法說會",
       "datetime": "2026-12-08T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -809,7 +831,7 @@
       "company": "松崗",
       "type": "台股法說會",
       "datetime": "2026-12-09T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -881,14 +903,6 @@
       "company": "雍智科技",
       "type": "台股法說會",
       "datetime": "2026-12-09T15:20+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1201",
-      "company": "味全",
-      "type": "台股法說會",
-      "datetime": "2026-12-09T16:00+08:00",
       "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
       "source": "TDCC 公司投資人關係整合平台"
     }
