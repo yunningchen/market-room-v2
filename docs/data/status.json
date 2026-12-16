@@ -1,6 +1,6 @@
 {
   "market": "TW",
-  "generated_utc": "2026-12-14T23:42:54.080756+00:00",
+  "generated_utc": "2026-12-16T01:40:24.981980+00:00",
   "candidate_count": 1992,
   "attempted": 1992,
   "successful": 1987,
@@ -8,8 +8,8 @@
   "unattempted": 0,
   "success_rate": 0.9975,
   "history_written": 250,
-  "stored_symbols": 6821,
-  "fresh_symbols": 6818,
-  "elapsed_seconds": 458.5,
+  "stored_symbols": 6816,
+  "fresh_symbols": 6813,
+  "elapsed_seconds": 354.8,
   "note": "7-day retention is not a real-time freshness guarantee. Check each stock date."
 }
