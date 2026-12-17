@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-17T23:08:14+08:00",
+  "updated_at": "2026-12-18T02:10:54+08:00",
   "news": [
-    {
-      "market": "台股",
-      "title": "全球經濟指標 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
-      "published": "2026-12-17T20:47+08:00",
-      "publisher": "鉅亨網"
-    },
     {
       "market": "財報新聞",
       "title": "12/17 台股行情》台股昨大漲 764 點、台積電重返 2,020 元，美股反彈、今聚焦央行利率決策 - 果仁家",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43LUVXc2w3STJIcC1RYTJWVDV3MkdZS1h1U1JscFc1Q1FPbF92M2pDM2loQlJxOWtuaXdxQUN4a2xvUEh4ZWJXeWJsbFpBR1RxZlVF?oc=5",
       "published": "2026-12-17T10:18+08:00",
       "publisher": "果仁家"
+    },
+    {
+      "market": "美股",
+      "title": "美光財報料展現強勁成長 華爾街卻緊張不安？ - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WOGdXRU5HWEozb0hydWhFc1B1ZnlkU2R6SWl4MUxUTkpfbDNMSnM1czctbUxtbEd0N3MtZWRrMlJvYXE1OElmY0RXZnVENmc?oc=5",
+      "published": "2026-12-17T10:00+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -30,18 +30,18 @@
       "publisher": "經濟日報"
     },
     {
-      "market": "台股",
-      "title": "台股週二重挫926點 盤中一度摜破三萬六大關 - LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPdUdaTjhxaFVKdktJZzR2WUx5SlF5T2wtR3pJN0lRMEJlclgwM3BaUWtKa0llcHJRa0gtU2VNMktlNUpQU0xvMzhYdVRfTUlIdDRWSFRhZW1HNHBuVVc2MFJCTG1OVUtha1o2RHM0eFRlOFpWU3Y4Z2NHc3VjcGVSU29NVzZXYnBYQzNaNjhWbmI1YURnaDhyODNieTdtNVlZOGtIWGdfSmJRWTdMZnhGU1I4NUd0TVF2SWJ2LTFFMUdQTlA4M1FnVDQwMXMwQXhTSlcwWWxkRGZjNy1zR01PX0hXdHA0YThZZmlyNFMzNkVFTzlhOEtieUU3d3g5ZTFMY0ZrVTdBRHpOWkU5WVp0cnE1dnBTOFYxal9OVnNGMzdzX294?oc=5",
-      "published": "2026-12-16T07:39+08:00",
-      "publisher": "LIFE 生活網"
-    },
-    {
       "market": "美股",
       "title": "輝達市值從高點腰斬！美股連2天收黑，甲骨文財報優於預期逆勢大漲9.9% | 財經中心 | 財經 - 風傳媒",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16SnlWMUxQMHBnVkNlbWtTRk1td3hxMUM3YjZ0Q3kxVk9tejc1SUIzUUZxVFpDY19KUGIzdkRyYmVCVFZTQVdUanFwSGZsQQ?oc=5",
       "published": "2026-12-16T07:20+08:00",
       "publisher": "風傳媒"
+    },
+    {
+      "market": "美股",
+      "title": "AI前景不明與升息隱憂夾擊 美股反彈無力全面重挫 - 民視財經網",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYldRanBkalllTVE5SWxPaG9rYkg4T1J1OUxYSmNzaWtVQUVJaW43UERsdnRkWkRUNngxR2M5TTJPMzBJTUlqbFl2bENxZFpEM1lPZTlWYjRKWmFVQkFqOUhUWFNCUQ?oc=5",
+      "published": "2026-12-16T06:10+08:00",
+      "publisher": "民視財經網"
     },
     {
       "market": "美股",
@@ -56,13 +56,6 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1lQ0ZsUm8wMFJoZ3Nqenc4eFZIWm1RMHFVTXRZUUFNRVZ3MlhxcXlIdC1OakFTc3dBSDBMcEtIS0UzVFZiWXBrWnY4VQ?oc=5",
       "published": "2026-12-16T06:00+08:00",
       "publisher": "鉅亨網"
-    },
-    {
-      "market": "台股",
-      "title": "就市論勢／載板、電源模組 可留意 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ1RWbzM5LWJrQUJDNmpwTXlja3BueGFCZ1Y3Z2VueThELV9Uc0t5aFJWTklabzFBd3IxbEF5QU9qcTJjR2hOQ3JZajAzcWlNUS10dnQ0WDVBTU0tLTNIdHp6QzN1azlHUTlUai1pd1JNYmhSS01QcTRYTnJTR2FfddIBX0FVX3lxTFBOUm9vWUV2bTVkT1k1QjEycENVXzdVYklyWHRSRW5sQjRveFREZ1RTS2xlc05yeWlyX1dmcDViY1k0YmtfMVVwRnJ6NEFTTGlZaDl0RnRCbXRsWkxYZUU4?oc=5",
-      "published": "2026-12-15T23:37+08:00",
-      "publisher": "經濟日報"
     },
     {
       "market": "美股",
@@ -98,13 +91,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XZjBsRHFscjlZaHJRWTBCV0hFd2JIWWxwa1dMUDNFU0x2WUNFbE5ZTmhRRklsb3J5cHJ6eDdtR3FuZWNVRlhZZ1R0eWc5aFU?oc=5",
       "published": "2026-12-15T15:50+08:00",
       "publisher": "鉅亨網"
-    },
-    {
-      "market": "台股",
-      "title": "長榮海運案未結 長榮鋼鐵又遭告發 律師：怎麼又是張國華？ - 品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvWHgxSXZxaUNBQUdGMjlTb2ZBSWlzVWZBMlJBU05JVDNVY0ZuQkxzV29BM0Y1NGw3ZXVERUNJNDAweFE2ckQ2VWVlQTk1X0E?oc=5",
-      "published": "2026-12-15T13:59+08:00",
-      "publisher": "品傳媒"
     },
     {
       "market": "美股",
@@ -157,17 +143,17 @@
     },
     {
       "market": "美股",
-      "title": "〈美股早盤〉上周賣壓過後主要指數開局平淡 甲骨文財報成反彈首道考驗 - Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPYnNmMFVnQ0FieVQwbktMWXRKNGN0eUxLUGRRYjBET1ZfbmxSN1ViS2ZfMzVLYkNseUZobllKN3B0UTBsMHNteWNEbE5SM1c2a2k2aE5RYUlsMk9xRlJacEVXRERlRWtsMXYyZ3h2S1JaeGtQcURyTThaRTBpVlltUGlPSXNFRXEzTVMwZjlFRXlvRGtqUnJlRGJCUXRMZVhqNzhIZjVXTUdFbk5iTXAyNWZWSmw2QjF5c1YybnBUdTBmZXBQS3hvLUc2cmFhVkxuUXdxdVVCYlNqSHJmWnpwdDVsVk5YSG1zYmZBc1lfelNVRlNQYXNIM2VpM1lleXBKNjNWY2VQSlU3YTZEVjgyVVo2MzhPZmpOTHNHNGVYbHRGYzc3RXNCelR4eUwyWnhhZEhkcGVtVVZBZThYQW04TEdLMXI0ZnhOZ1VQcEJ0UFJnWFJON3ZrdVZUamg0OE9mWFl5OVJFQ2h3X0U0ZXZXY3dvWnFoRUNLRFhTaWY4eDl2bDViS2c0a2RBd3N4ZWptcGdOYWVjdzR3WGV0cmEzVGZDeTgycExJZ0dpZ3ZGTE92dng1SDlnYTFMUVNUV29fVWd2THlyMFk?oc=5",
+      "title": "〈美股早盤〉上周賣壓過後主要指數開局平淡 甲骨文財報成反彈首道考驗 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qdVNiRTJsZ1V4SHl1a1hBUzFMeF9UM2VfdS1PamdWOTltRUhjVktORWlCbURIT0dEMjZYTVJGOGlzZi16LTBXTzQyQkxwZnc?oc=5",
       "published": "2026-12-14T22:38+08:00",
-      "publisher": "Yahoo 財經"
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
-      "title": "【美股盤前】甲骨文財報今晚登場，AI需求能否撐起科技股？（2026.12.14） - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYm9TaG1xUUNMcWdtRDI3LUlXNHFGU21GekNzQ202V2IwQnRSMU9JaGlVcU5zU1RBSmJ5dV9ZUVRnb0loU3g1TGxHZTA4LXI2NVR0ZG5XWlh2bVdnam90R2pLSEtHZnZjcFM4dFNFaHAtcUhGWGtnRmFqTXg5SThXclNldUV4aUFUdENBQlhGQmVGcHcyd0JVZDJRRFI3TUVPUC1Jc3hnLWJOc0pOYzdHTS1Lc3pGYlVVMlgyclFOd09YNGFVcHRYWGpYelFVWDg?oc=5",
+      "title": "【美股盤前】甲骨文財報今晚登場，AI需求能否撐起科技股？（2026.12.14） - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xTnVRem15ZXNVRWVkbGM2aFlsZ2dYdTNaYjhkOFdTTEJhZ2c0c1c5cWVNS2VTNmRtV3g3Mk1XWFlwM0JNU1ZrV0ttaTJVM0J4U053YnhBWmxJX2lYTDh3WWxGcldRS2c?oc=5",
       "published": "2026-12-14T18:02+08:00",
-      "publisher": "CMoney投資網誌"
+      "publisher": "CMoney"
     },
     {
       "market": "美股",
@@ -178,9 +164,16 @@
     },
     {
       "market": "美股",
+      "title": "聯準會升息與AI晶片熱潮拉鋸 美股三大指數週線全盤皆墨 - LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPREdZNVMyRTJiUlBoWHc4SDAxTHJRUUJTU3plN2pCS2lPbFRzZzJHLVZaaWUyMW5KOWdocDEtSnJ2VTh6aDA4YTRmc2VOY0VVVlpGaXllVEdtQmxRWFA3YmEwSG5mOWppYU5TLVZpWGc5elVsbFotNW1Vb3VpeUo0YUpnam54Q2FxTUJOT0YyazZDQjE3aWRjNVoyX0U0dzF4UWtyT090djhJcktUZDk2ZjFmVThJUllLTzFGdXhKVFBoRzJUZHRVeDVoeDJQWUFkSDFybXpRcFRvVUlubEU3YW5jVHRJdFlsaFZEM294bGljbzhfUkFzY280TVd4VXJfenJFVzloVElteUxaZ0EtZV9EMmg2UGJCZzM5SjdkcUt4bXdiQUdjT194M29VbGpZQmdhMjRmdU8yUkxzQ01RVEtKSktiSExSS3VLRzFKNS1BSDdlUHFIekZVMU8yU05RaGhHNjEwYlBUZEE?oc=5",
+      "published": "2026-12-14T10:20+08:00",
+      "publisher": "LIFE 生活網"
+    },
+    {
+      "market": "美股",
       "title": "美光、甲骨文財報登場，輝達遭調查與聯準會升息陰影籠罩年末，美股期指反彈 - BigGo 財經",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oLVg1UGZ2YzJldjQ2Y3FwQ2I3R3l4aVJKWDN5RG9yc2lIaFRpYkpOR3JmNWN4alo2VVY2ZjNHdjJfbTAtN1dmZERaRjBkc1ZQaFJUTThvSkExYUtVTmJnaGhpSzZ0aXpidTVON1dpLXJSRHVCc2pSd2hR?oc=5",
-      "published": "2026-12-14T10:11+08:00",
+      "published": "2026-12-14T09:45+08:00",
       "publisher": "BigGo 財經"
     },
     {
@@ -219,18 +212,11 @@
       "publisher": "經濟日報"
     },
     {
-      "market": "台股",
-      "title": "上市公司11月營收6.36兆元年增51.98% 證交所：電子通路、電腦週邊、半導體成長居前 - 品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TR3d0ZWtKOUd2OWlyRGl6ZzNIX0J5VVZEZ0E0NzBDSFVKa3JORHFadlJpY0lJalVoMkg4VHVzLVJLWEhfZGNSMTdZYXhna2c?oc=5",
-      "published": "2026-12-12T16:57+08:00",
-      "publisher": "品傳媒"
-    },
-    {
       "market": "美股",
-      "title": "美股隨油價大跌減輕通膨疑慮而止跌 下周輪由甲骨文、美光解答 AI 疑慮 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pdUNiVUtETThka3U0YnpoYThKNk5xdnBXX040Ukt4TVVBZDJvQlVMakZiRDRJZ2phLXB4cTBYSldibXF5WlNCdUxfczdyV0N4T2VsUWFNMi1jaGJr0gFiQVVfeXFMTksxVHY2VkxyQTJoYVRmNTJWeVBxTWNKSVZCVnd3YTYybWViV2J2SEF4T2FkYUkzazVGT2lLN0JyZVg1Sm5xaExWd1FqTUxNb3dhMkhFaHpaNWozTU12eENhVnc?oc=5",
-      "published": "2026-12-12T13:21+08:00",
-      "publisher": "經濟日報"
+      "title": "科技股反攻也救不了！博通高層直言「這類AI訂單」不接 IREN暴跌12%、CoreWeave跌7% - FTNN 新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwS0hNQ0d5SEo0VGlqNmN3Vkc5ZERELXJPMnVlZlVRSmYySFlGcjdZNDFLVzE3R2dNR3BhZVoxa1NLcWhQYnVlNDlqZw?oc=5",
+      "published": "2026-12-12T18:50+08:00",
+      "publisher": "FTNN 新聞網"
     },
     {
       "market": "財報新聞",
@@ -322,483 +308,15 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeTJsZWZ6LWUyd3I5MDV1QjhidW5uX0o4YXF4VGI4SS1sZDhCN1dKbExTQ0tKTWJHOXBRU2k2ZE5FSG9hTEZlQ2FwNEhPVUVwMnFJQklUY0VpaTM4SGRnc1V3TTJjaFBTWGFzbEgyVGVWQUdVSlN2aWFwWVphV3hHd0tNWW5STlFnaXZhRVhB?oc=5",
       "published": "2026-12-11T03:00+08:00",
       "publisher": "CMoney投資網誌"
-    },
-    {
-      "market": "美股",
-      "title": "美股重挫！道瓊狂瀉1080點、跌破5萬大關　台指期夜盤跌803點 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GVkYyTFBNRE44MWdWM3MxNDc0bmpycVExd3Y0RE1lLTR6UUl2TVVVVWdnSlBkMm1BSHNBSW9UWUIza2o1MDZKbk5DOXNGSjZqYXfSAVBBVV95cUxNRTRNckVWNEdTd1MtRUthNW5WYnpNcHFJeXlZbVpQMWJJZmtUazRZcUhqMWZOa1owQXdHM3ltYXM0N1hTd2NKMUp2WjZqZ1hxaA?oc=5",
-      "published": "2026-12-11T01:26+08:00",
-      "publisher": "ETtoday財經雲"
-    },
-    {
-      "market": "美股",
-      "title": "〈分析〉CPI降了通膨仍難壓！華爾街有人主張Fed明年升息4次 有人憂衰退 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uVG9iR0VJUTFMUGlJY3BKbnk3aENNd1RUbmtZdVJFV3VNWkFkMlRGMFptU3dRTEhfQzdheDNDMWZJMS00Ym01SFVnVzhKbHM?oc=5",
-      "published": "2026-12-11T00:18+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "華爾街遭科技與工業股夾擊重挫，輔以升息押注攀升 — Nvidia 檔案延遲、AI資金鏈隱憂引爆市場恐慌 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSDQzdmJKNnNLZjJFM2dZY3RaNF9rSTR5N1UzQi1OcmlHV1NqSi13MlhmUkduUElubl9QQ2R2TzI5YnpEMEVRQWd1bVpNSTIxM1V3NjlnbU5TMGh4ZDE0V1pVa0xkNlRmNFJRbS1Tci1iYld6MTNVY0pWOHR3YUhwUlplMFd1MnhSbzlMTkh3?oc=5",
-      "published": "2026-12-11T00:07+08:00",
-      "publisher": "CMoney投資網誌"
-    },
-    {
-      "market": "美股",
-      "title": "AI投資疑慮、升息雙重夾擊！道瓊盤中狂瀉逾千點 台指期夜盤急殺 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uRzRPZmczZWxocXh3eGJ3ckNqMEdOOW9SUktvR3RoQ1VPdUdRcUNtZnZ3WkNWOFJSNmE1aHpRWXZVYUI4VTh0cUx6azdqZXd5MlJyUllMbXhIc1VkX1JF0gFkQVVfeXFMTm9pRjRELUtGMTE3MUd6LTJvYzZsNzRrYnY0cmlHRU5MY1hnc2h2M3VMaGx5R3ZHa0oxbm1XY3BTVXY4SHNtN29DbFFkLUdycEpfVGYtM2Y4bDRnRWxBYXV3YU9fVQ?oc=5",
-      "published": "2026-12-10T23:46+08:00",
-      "publisher": "自由財經"
     }
   ],
   "events": [
-    {
-      "symbol": "3055",
-      "company": "蔚華科",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T13:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1707",
-      "company": "葡萄王",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1796",
-      "company": "金穎生技",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1808",
-      "company": "潤隆",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2070",
-      "company": "精湛",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2230",
-      "company": "泰茂",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2406",
-      "company": "國碩",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2430",
-      "company": "燦坤",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2538",
-      "company": "基泰",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2542",
-      "company": "興富發",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3066",
-      "company": "李洲",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3128",
-      "company": "昇銳",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3444",
-      "company": "利機",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "4406",
-      "company": "新昕纖",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "4702",
-      "company": "中美實",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "4938",
-      "company": "和碩",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "5211",
-      "company": "蒙恬",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6533",
-      "company": "晶心科",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6615",
-      "company": "慧智",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6785",
-      "company": "昱展新藥",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "7780",
-      "company": "大研生醫*",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1217",
-      "company": "愛之味",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1449",
-      "company": "佳和",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1515",
-      "company": "力山",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2114",
-      "company": "鑫永銓",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2208",
-      "company": "台船",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2250",
-      "company": "IKKA-KY",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2706",
-      "company": "第一店",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2734",
-      "company": "易飛網",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3284",
-      "company": "太普高",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3390",
-      "company": "旭軟",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3515",
-      "company": "華擎",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3580",
-      "company": "友威科",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3713",
-      "company": "新晶投控",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "4535",
-      "company": "至興",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6164",
-      "company": "華興",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6215",
-      "company": "和椿",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6512",
-      "company": "啟發電",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6516",
-      "company": "勤崴國際",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6568",
-      "company": "宏觀",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "7835",
-      "company": "永悅健康-創",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "7983",
-      "company": "欣亞",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "8482",
-      "company": "商億-KY",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "9911",
-      "company": "櫻花",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1341",
-      "company": "富林-KY",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3085",
-      "company": "新零售",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3234",
-      "company": "光環",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "5278",
-      "company": "尚凡*",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6266",
-      "company": "泰詠",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "9910",
-      "company": "豐泰",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "9942",
-      "company": "茂順",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3296",
-      "company": "勝德",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "4582",
-      "company": "聚恆-創",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T15:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2537",
-      "company": "聯上發",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T16:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "7631",
-      "company": "聚賢研發-創",
-      "type": "台股法說會",
-      "datetime": "2026-12-17T16:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
     {
       "symbol": "8162",
       "company": "微矽電子-創",
       "type": "台股法說會",
       "datetime": "2026-12-18T12:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -806,7 +324,7 @@
       "company": "中航",
       "type": "台股法說會",
       "datetime": "2026-12-18T13:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -814,7 +332,7 @@
       "company": "德律",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -822,7 +340,7 @@
       "company": "建碁",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -830,7 +348,7 @@
       "company": "昇陽",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -838,7 +356,7 @@
       "company": "陽程",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -846,7 +364,7 @@
       "company": "迎輝",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -854,7 +372,7 @@
       "company": "其陽",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -862,7 +380,7 @@
       "company": "欣普羅",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -870,7 +388,7 @@
       "company": "雷虎",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -878,7 +396,7 @@
       "company": "志旭",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -886,7 +404,7 @@
       "company": "振樺電",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -894,7 +412,7 @@
       "company": "沈氏",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -902,7 +420,7 @@
       "company": "高林股",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -910,10 +428,452 @@
       "company": "合世",
       "type": "台股法說會",
       "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2064",
+      "company": "晉椿",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2414",
+      "company": "精技",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3362",
+      "company": "先進光",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4142",
+      "company": "國光生",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4526",
+      "company": "東台",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6208",
+      "company": "日揚",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6716",
+      "company": "應廣",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6840",
+      "company": "東研信超",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "7427",
+      "company": "華上生醫",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "1315",
+      "company": "達新",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2033",
+      "company": "佳大",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4166",
+      "company": "友霖",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6114",
+      "company": "久威",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "8076",
+      "company": "伍豐",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "5301",
+      "company": "寶得利",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T16:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6921",
+      "company": "嘉雨思-創",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T16:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2889",
+      "company": "國票金",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3213",
+      "company": "茂訊",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3708",
+      "company": "上緯投控",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4726",
+      "company": "永昕",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4737",
+      "company": "華廣",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6199",
+      "company": "天品",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "8462",
+      "company": "柏文",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "8929",
+      "company": "富堡",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "1560",
+      "company": "中砂",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3092",
+      "company": "鴻碩",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3167",
+      "company": "大量",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3322",
+      "company": "建舜電",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6272",
+      "company": "驊陞",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6842",
+      "company": "瑞宇",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3379",
+      "company": "彬台",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4128",
+      "company": "中天",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6589",
+      "company": "台康生技",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4590",
+      "company": "富田-創",
+      "type": "台股法說會",
+      "datetime": "2026-12-21T15:10+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3038",
+      "company": "全台",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3147",
+      "company": "大綜",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3257",
+      "company": "虹冠電",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6914",
+      "company": "阜爾運通",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "8096",
+      "company": "擎亞",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "8349",
+      "company": "恒耀國際",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "1455",
+      "company": "集盛",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2642",
+      "company": "宅配通",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3563",
+      "company": "牧德",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4540",
+      "company": "全球傳動",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6225",
+      "company": "天瀚",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6753",
+      "company": "龍德造船",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "8342",
+      "company": "益張",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4568",
+      "company": "科際精密",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4743",
+      "company": "合一",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "7418",
+      "company": "香繼光",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2395",
+      "company": "研華",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T15:10+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6863",
+      "company": "永道-KY",
+      "type": "台股法說會",
+      "datetime": "2026-12-23T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3595",
+      "company": "山太士",
+      "type": "台股法說會",
+      "datetime": "2026-12-23T14:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4178",
+      "company": "永笙-KY",
+      "type": "台股法說會",
+      "datetime": "2026-12-23T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6122",
+      "company": "擎邦",
+      "type": "台股法說會",
+      "datetime": "2026-12-23T15:00+08:00",
       "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
       "source": "TDCC 公司投資人關係整合平台"
     }
   ],
-  "errors": [],
+  "errors": [
+    "台股: HTTPError"
+  ],
   "notes": "新聞為公開 RSS 摘要連結；法說會時間以主辦單位最新公告為準。美股未確認的財報日期不會推測填入。"
 }
