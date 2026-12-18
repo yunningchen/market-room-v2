@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-18T10:52:10+08:00",
+  "updated_at": "2026-12-18T13:29:46+08:00",
   "news": [
-    {
-      "market": "美股",
-      "title": "〈財報〉Nike轉型仍遇逆風 大中華營收掉29%、北美也由增轉減 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kM1RRbXZJOXpHQU1CZ1Z2RjM1NHFRc0owNmctU2JhNFk5TGo5elJKdktGWFBaWmF4SVVYdmgyVnJwZjlaRGppY2o4NkZjRUk?oc=5",
-      "published": "2026-12-18T08:50+08:00",
-      "publisher": "鉅亨網"
-    },
     {
       "market": "台股",
       "title": "全球經濟指標 - 鉅亨網",
@@ -45,6 +38,13 @@
     },
     {
       "market": "美股",
+      "title": "【美股盤前】Fed升息後盤前崩跌，Jabil財報能否撐住科技供應鏈？（2026.12.16） - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHNvQTBXclVoRTZDSjFlcXlKN3RYSUFiU2RFOVRMVlBiZm85QmRkeHhma2dybmhoVm5wa2V4N1RSOWNsdENVUWZfS3V4RjVDZC1iUkVreE5HNHp1RkRQbXhRTkRpNlRrYWtfTGVveWsxNWN4WjhQYVpaTG5HcXZJdUc4ZV9NR1RDYnFIUFRR?oc=5",
+      "published": "2026-12-16T18:02+08:00",
+      "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "美股",
       "title": "下周輪由美光甲骨文財報考驗 AI 下周開盤前 五件值得留意的國際大事 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HUmYxWU5PUFl6MnVrSXl4d1hiajBQREY1X25MLXZzeEZ3cVJ1c093ZkJVZnQ2Y0hPUEc3VWxvS05xdE91VWM2MFEtQUV5RWYxa3NYQk1GWFJheEln0gFiQVVfeXFMT1dEZzRLNDR2UDRfRTh4OE5TNHdxb1NCNy1UZ0wwdXB6b09CSUdKa09tandHVkxlNVVsd2x3NXF0UERYanRPRGlZdzZkUVBLZkxRa0ZkN3NacGFxZUNmUnM2SWc?oc=5",
       "published": "2026-12-16T16:00+08:00",
@@ -55,6 +55,13 @@
       "title": "知名投資人Niles出清輝達持股 稱AI獲利預估需調降 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wSmJFY05BY1M3aU1EcUttVWhLYk1WcW5sRHN5VnVqZzFPVGlWWmw5V0tVQjB1RU9sRDJDNHY2c2FteWthT25yN3Y1ald1LWM?oc=5",
       "published": "2026-12-16T15:50+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "華爾街繁榮主街無感！美國企業獲利攀升 勞工所得占比卻跌到新低 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hQXgtVGthX2ZHWHY5T1FHclpYVXQtR25mdGhfSFlxdjU3ZVZwUHQ1LWlqRGNIcXNRT0JTUFFtVld4RC1BcWlFWmR3UDFzNGM?oc=5",
+      "published": "2026-12-16T08:20+08:00",
       "publisher": "鉅亨網"
     },
     {
@@ -70,6 +77,13 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16SnlWMUxQMHBnVkNlbWtTRk1td3hxMUM3YjZ0Q3kxVk9tejc1SUIzUUZxVFpDY19KUGIzdkRyYmVCVFZTQVdUanFwSGZsQQ?oc=5",
       "published": "2026-12-16T07:20+08:00",
       "publisher": "風傳媒"
+    },
+    {
+      "market": "美股",
+      "title": "今年美股漲幅剩不到4% 華爾街卻敢喊明年漲20%！來自三大底氣 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PVXU4SXdpbXI1U25qTkl0XzNkbVlLU2xtSWhrOXlzQ2kxRG5SMi1iSkZvMjd5LTdYTFJJaXBDM2JYaUdhVjVJaVVVanpoYWM?oc=5",
+      "published": "2026-12-16T06:50+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -126,6 +140,13 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Bb1p1bzdUWHQ5LTBLa2oyQmlwVGV5OUNHN05xbV93cVVxbDltZXZlRTBUelg3WHZNUkRIVXlEWGUyaC1yelFuRlo3cmVpenl5cjlVWHRsdEF5enNOU0HSAWNBVV95cUxOS1NTRVdIdW52WWpBMUJXdXNWVUx4QWpYelNKdnBuWFBSLU1KUjFubk0wS3o3eVE2dk1jeFlJdkU4YzNSaXpYMXlkbTRCc0dRNG8xVXZZdG5ydkZXeGR1MEp4RVk?oc=5",
       "published": "2026-12-15T18:52+08:00",
       "publisher": "vocus.cc"
+    },
+    {
+      "market": "財報新聞",
+      "title": "長榮海運（2603）做什麼？跑全球貨櫃航線收運費，獲利隨運價大起大落 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZ05PZzFNbGxPTTIwUUhGME9YYVFEWTlDaEpObmFxNDdubkYtSVBObUZqUGM1WDBsUVlIZ2RlVHVyUjA0SUhRX1RVVW9vSF9xbHpUaG53?oc=5",
+      "published": "2026-12-15T16:00+08:00",
+      "publisher": "口袋證券"
     },
     {
       "market": "美股",
@@ -219,6 +240,13 @@
       "publisher": "鉅亨網"
     },
     {
+      "market": "美股",
+      "title": "「拋售美國」交易退潮！華爾街集體看漲：美元有望迎來持續數年的強勢週期 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JNDVwS2dtT3M2Nmk3WDZjRk93ODFhTUhSdV9vMEswZmN0bTFEWWJ2Rm1EMk5WQUE2bFlna2Q0Ujg5SVZDYU5BR3B0N3FlSUE?oc=5",
+      "published": "2026-12-14T10:50+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
       "market": "台股",
       "title": "全球金融危機陰影浮現 臺灣不能把國家安全寄託在美國身上 - 品傳媒",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CR2pPRFNSekt3dHlwQTFuOWRhZy1La0xkZ0R2Y3dGb25ZcUVzUUdxd1JIZW1NWGNQVXJHdVVnZ2JSUS05MUtUaGFaX01KTVE?oc=5",
@@ -290,6 +318,13 @@
     },
     {
       "market": "美股",
+      "title": "【即時新聞】AI財報將揭曉！甲骨文(ORCL)自高點回跌60%，外資逆勢看漲逾160% - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRG9YeS1Tb19VY1YtYVVSemxNYjBMbFdNdk9lSm5zMWZvejF5SVhHWXpNMGFmb3duekoxR2FvRVc5bVNud2VEVy1Wd3JxYklEdVd2REdvb0paV0h0R3BzRDRxTUNGQzFtM3VPX0VRLWxfTHR0TmtOT2JjdDc5SU1jOTljNzktdDlFTFBzZFZRbmU?oc=5",
+      "published": "2026-12-12T06:33+08:00",
+      "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "美股",
       "title": "美股周四為何暴跌？華爾街大多頭：買家罷工 場邊伺機而動 - 經濟日報",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fSUZ1alBqWkJiTVhGdjdKUzZzSXVaSW9CM2NtSW4tQV9heVFoQmk5Rk9BU0lZa0gySW0wdUFPY1BVV21WZDRzb2JvRDVId3lkOGx2elFZR1BaMWdB0gFiQVVfeXFMUG9ZT0dZZEpKUWlucXBQUGxLMjBXVzBPb2RuMmpQMHROQnhuektjcnlmUWtlcUtybjVqYXZIbFpadlF5RVRsdDZyZjR5OFp2ckNjdXVKOWMtUnNwd2k4MHhrUXc?oc=5",
       "published": "2026-12-11T21:37+08:00",
@@ -308,34 +343,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rSGNNdUVMOGVfcTdjSWJ3emNZMHZJZWJaX2xOZTFkUjFZWldxZkVneklZamVGREJKaElxXzM3RUpDaTRRS0Ewb3dEZkNnSFRuY2NUX1RKVk4?oc=5",
       "published": "2026-12-11T16:00+08:00",
       "publisher": "Yahoo 財經"
-    },
-    {
-      "market": "美股",
-      "title": "輝達利空出盡了嗎？10-Q揭監管、治理與成長風險 華爾街看法分歧 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFByUjA1am9qUTQ0d2FLYnlscTViSVh4XzZ2UWFOM2NyM0xMSUZnbjhfLVJuVHhzNUVaVnFVSFJhVWpSLUJ1UlA2VnB3dmdiNEk?oc=5",
-      "published": "2026-12-11T13:10+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "美股延長交易23小時 富邦證、國泰證新服務均將上線 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJY3QzazhmZHhhNUlJcUFIelhZTWJLUUlvNmYwRmRUejk1Zm03cGx0SGdTbHQyakxScnItVV9xNF9DRUZidGVTQ1BwM1N1QlU?oc=5",
-      "published": "2026-12-11T11:47+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "美股「這次跌得不一樣」 華爾街怕聯準會親手終結4年牛市 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lT0FOWDNQZGR4b3FFN05TdVVScXhwdzlvZXg4OXEtRVBvLVdHZXdLV1FFcGFzY1VvUkpqb3NaV3poc0RtMURKUjZWaW5hVUE?oc=5",
-      "published": "2026-12-11T11:34+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "全線重挫，美股「這一次跌得不一樣」！華爾街擔心「聯準會終結牛市」 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wdjhmLTVfMmhhRlNadC1UQ2Z2aGZueUxjOGRvUXFDZ013LTA3RzMzSkJRMGhhTXRHdElSbXE3ZDBHa1VqNjhEUVpwdnJHalk?oc=5",
-      "published": "2026-12-11T11:04+08:00",
-      "publisher": "鉅亨網"
     }
   ],
   "events": [
@@ -818,10 +825,88 @@
       "datetime": "2026-12-18T15:00+08:00",
       "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
       "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "5452",
+      "company": "佶優",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6114",
+      "company": "久威",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "6597",
+      "company": "立誠",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "8076",
+      "company": "伍豐",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "1229",
+      "company": "聯華",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4432",
+      "company": "銘旺實",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "4909",
+      "company": "新復興",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "7803",
+      "company": "雲象科技-創",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T15:30+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "1708",
+      "company": "東鹼",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T16:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "5301",
+      "company": "寶得利",
+      "type": "台股法說會",
+      "datetime": "2026-12-18T16:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
+      "source": "TDCC 公司投資人關係整合平台"
     }
   ],
-  "errors": [
-    "TDCC page 60: TimeoutError"
-  ],
+  "errors": [],
   "notes": "新聞為公開 RSS 摘要連結；法說會時間以主辦單位最新公告為準。美股未確認的財報日期不會推測填入。"
 }
