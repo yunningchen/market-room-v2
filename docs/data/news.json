@@ -1,11 +1,25 @@
 {
-  "updated_at": "2026-12-19T22:15:17+08:00",
+  "updated_at": "2026-12-20T13:10:09+08:00",
   "news": [
+    {
+      "market": "美股",
+      "title": "標普三天強彈6% 耶誕老人行情能否趁勢登場？周三通膨數據是關鍵 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZG1IRGZLaTVEUTg5Tzc1Tkx0SmRQekpqeTRWRWdCODZOZ2ZMNm9KTmpGWW9lNkswQ3pzY08wTmNmYUhpOHhwQkVQdnRid1dJNm1Kdmx6M3I4NEE10gFiQVVfeXFMT2ZobS1LUklMaEVaQl9pV2J4a1dKNWd5ZWJLZXBkdU0yUVkyeFROOXZqUFhNSUdqak5qOFExVzFDM2RzbTEwTmdsMXFLbFJYSlVxSmIyNWQ3WUF3WTB6cnFVamc?oc=5",
+      "published": "2026-12-19T13:23+08:00",
+      "publisher": "經濟日報"
+    },
     {
       "market": "美股",
       "title": "美光明年HBM賣光了！股價為何還跌？華爾街盯上2028年 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93V1doalRFZEJKTGhiZ0ZYWFVHakMxVnRvWXl1M2VUNThiZEY3a0lOQlBERUs3d1RkN3JVVXVsT3lNMjMtOHdUZzlCaVlGTHc?oc=5",
       "published": "2026-12-18T23:00+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40VWNRY1NncDJKY1R5TGNoSU53R0hoQzhLX1NCdWdKd2lIQnkzSHdkUzBpb1dBQ3AwZmprUHFNTUl6bWFCZXZGSE10XzM1SlE?oc=5",
+      "published": "2026-12-18T11:20+08:00",
       "publisher": "鉅亨網"
     },
     {
@@ -17,9 +31,16 @@
     },
     {
       "market": "美股",
-      "title": "〈財報〉Nike轉型仍遇逆風 大中華營收掉29%、北美也由增轉減 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kM1RRbXZJOXpHQU1CZ1Z2RjM1NHFRc0owNmctU2JhNFk5TGo5elJKdktGWFBaWmF4SVVYdmgyVnJwZjlaRGppY2o4NkZjRUk?oc=5",
-      "published": "2026-12-18T08:50+08:00",
+      "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xU3pYM192Ui1LdEYzS1RNcGdqaWU5OVRxdFFDUEdJRDc3OHlyRXdHRU5xQTJjS2dmek1zUmlDU1BYVWxzZ29VVl93dlRXTk0?oc=5",
+      "published": "2026-12-18T05:36+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Wll4d1ZnM01PUHUzblNGblhubWRUWG5ManQ3Y1phVEhMSDhkYnd2UThXd0RKRXNlSU9rbGpwX3V1M3poOGI2dXlLZkZJYWM?oc=5",
+      "published": "2026-12-18T04:01+08:00",
       "publisher": "鉅亨網"
     },
     {
@@ -73,10 +94,10 @@
     },
     {
       "market": "美股",
-      "title": "財經名嘴：金髮女孩就是不再相信輝達了 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzdFdmQXB5c3hDY0pibkFyUXpsOXZCRlo2eUE0UFNrUEJCMlJmWHZrZmttaFBOc3V2eTBuZkFQb3pSbWNKY0JCajBrRjRsQkE?oc=5",
-      "published": "2026-12-16T19:40+08:00",
-      "publisher": "鉅亨網"
+      "title": "美股今年等得到耶誕老公公行情？策略師：AI 和 Fed 顧慮太誇張 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlWVc4a05RU3hJVEdBOHV3c2pHVGlZTXNoUUtsNjZ5OFlPcGUzOFRwaHR2YkdXSkplcFRTVDVNN21XUmJHd0g3ZWlaV01PNmJ6by1STW1mVXFEOE1s0gFiQVVfeXFMUEkzYjU0d1NIVUZyUEpGZTE2V1dQcHRuZ2pfbkxwWFowMFlzWjRoWjNQRExybHJlX2ttVEJLZjJEZkhiRl84V2J6alM4MkxKaTZESFZzNElPQkF5V3lmVXBYc3c?oc=5",
+      "published": "2026-12-16T20:20+08:00",
+      "publisher": "經濟日報"
     },
     {
       "market": "美股",
@@ -84,13 +105,6 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbHNvQTBXclVoRTZDSjFlcXlKN3RYSUFiU2RFOVRMVlBiZm85QmRkeHhma2dybmhoVm5wa2V4N1RSOWNsdENVUWZfS3V4RjVDZC1iUkVreE5HNHp1RkRQbXhRTkRpNlRrYWtfTGVveWsxNWN4WjhQYVpaTG5HcXZJdUc4ZV9NR1RDYnFIUFRR?oc=5",
       "published": "2026-12-16T18:02+08:00",
       "publisher": "CMoney投資網誌"
-    },
-    {
-      "market": "美股",
-      "title": "知名投資人Niles出清輝達持股 稱AI獲利預估需調降 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8wSmJFY05BY1M3aU1EcUttVWhLYk1WcW5sRHN5VnVqZzFPVGlWWmw5V0tVQjB1RU9sRDJDNHY2c2FteWthT25yN3Y1ald1LWM?oc=5",
-      "published": "2026-12-16T15:50+08:00",
-      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -118,13 +132,6 @@
       "title": "抄底散戶集體被套！為何美股年末行情「爽約」？耶誕老人不來了？ - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56d1dfVVkyaGZxdmRJLVZwRU9pT1M1LXVrdDBtd0FGZlFCTktocDhXRWtYUG1RM3FJSTczWDc2ZThNWjhYRzhMNWsyZU5zYUE?oc=5",
       "published": "2026-12-16T06:01+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "華爾街最悲觀！小摩砍標普500明年底目標至7700點 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ra1FSN1gzelUtUnNBaF82X3hkQ2RyNHJIaDR5cl9veXR5Z2hfYVNjcHNNZ0ZLN3B4UlllVEdTY0Z3V0ZORTVhenMzSHI0b00?oc=5",
-      "published": "2026-12-16T02:32+08:00",
       "publisher": "鉅亨網"
     },
     {
@@ -157,17 +164,17 @@
     },
     {
       "market": "財報新聞",
-      "title": "(2065)世豐法說會 2026/12、世豐財報、世豐展望、世豐投資亮點｜理柴知道:法說最速報! - 方格子 - vocus",
+      "title": "(2065)世豐法說會 2026/12、世豐財報、世豐展望、世豐投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JX1dpMm5ER3hNRXVRdXlXYkx4bEFPMnNFT3JnUWpaVTliTWdWZXF5eERRZ1hjWGtFM2RQY3NQa3B3cEVYN193d1EwY1luM2FCd2NaNm16Z0pXZ25CVlHSAWNBVV95cUxPOVFzemloWWx1U2VfZ0NvTUJVS2VLMHA5UFVyZVdjVGRwX1pzTGxCSVhVbi1SQ3M4V3V2QUpOTFlZQkpRUVhHVW8xWVVtOWNEOXhGUG1PdTBKdl81dnN0aW9TZ0E?oc=5",
       "published": "2026-12-15T19:18+08:00",
-      "publisher": "vocus"
+      "publisher": "vocus.cc"
     },
     {
       "market": "財報新聞",
-      "title": "(1215)卜蜂法說會 2026/12、卜蜂財報、卜蜂展望、卜蜂投資亮點｜理柴知道:法說最速報! - 方格子 - vocus",
+      "title": "(1215)卜蜂法說會 2026/12、卜蜂財報、卜蜂展望、卜蜂投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Bb1p1bzdUWHQ5LTBLa2oyQmlwVGV5OUNHN05xbV93cVVxbDltZXZlRTBUelg3WHZNUkRIVXlEWGUyaC1yelFuRlo3cmVpenl5cjlVWHRsdEF5enNOU0HSAWNBVV95cUxOS1NTRVdIdW52WWpBMUJXdXNWVUx4QWpYelNKdnBuWFBSLU1KUjFubk0wS3o3eVE2dk1jeFlJdkU4YzNSaXpYMXlkbTRCc0dRNG8xVXZZdG5ydkZXeGR1MEp4RVk?oc=5",
       "published": "2026-12-15T18:52+08:00",
-      "publisher": "vocus"
+      "publisher": "vocus.cc"
     },
     {
       "market": "財報新聞",
@@ -220,10 +227,17 @@
     },
     {
       "market": "美股",
-      "title": "美股早盤／耶誕行情蓄勢待發？費半上攻 台積電ADR漲約0.5% - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Gdk0xeHVNalV2bWtsMGJpNy1ta3FtMnVjZ3pQb0pMamI5Z3ZPbFJCV0Z1NjdnQ0gwU2JMN0QxRnVYU3pTTFdvQkJqcXhNWkpfcWtFLTJsampQOUM40gFiQVVfeXFMT3RCZG8xQUk5Q1lnWE5ETS1fQmkzemVVN3ptam9iOWxzQTRGUjRlZUp6UlhUSEFPSi1ZTE8yaUVvZ1hvaGw1M0xJRm1uUEVaZHFaWTJpWDAzeVpSMUd4NEJ6akE?oc=5",
+      "title": "漲18%對上跌10%！美股今年價值股為王 創26年來最大勝差 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2Q1NIY05Bd0FYX2ppZW00X2paem5NRHlUdzk4WHJEQ1BGNHZmOW5yRHhZWk9yT2hTLW9zZDhpcUNiZ2pIYTFQZWdRNS1zZ2s?oc=5",
+      "published": "2026-12-14T23:50+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "美股早盤／耶誕行情蓄勢待發？費半上攻 台積電ADR漲約0.5% - UDN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tc05ONWRtNmNzazBXUTJ2cUNaRTg5SlBfTlJ6TnRXQmx4QVBYTGM0eUtPY2ExYkVJMWNUNVM0LVFvb3pOOXhETEMwR2VMaXZ4?oc=5",
       "published": "2026-12-14T22:39+08:00",
-      "publisher": "經濟日報"
+      "publisher": "UDN"
     },
     {
       "market": "美股",
@@ -234,24 +248,10 @@
     },
     {
       "market": "美股",
-      "title": "「拋售美國」大逆轉 華爾街集體看好美元、小摩喊出多年牛市 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVTzZHZmJPSjJXZDVBNVBJR2R1TEotU2dIeGtlZ1k5WGFQUXFkUXBidFFyNkN1VDFkZEhoRDUzTVJsR2xsN21BaE5jTlRKNHM?oc=5",
-      "published": "2026-12-14T15:30+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
       "title": "華爾街早報：油價崩跌換來科技喘息，美股風險尚未充分出清，本週聚焦貨幣政策與AI財報 - PANews",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR1lpa2ZmUFpBNHdwSmhTUUFRMHlWQ1BGUG9QUVd3TGJ1cFNHWVZYTzRvMW1sTk5lSWk3VmpFSXQ2OEtiNXFPeUNnQVZHcWN4UDZKYm9lcXRybWlXdUNCU1ZXTnJadld2UXVPTkdTR0pBc0hwZHBVRzU3clVVejBWejN6cW5HUQ?oc=5",
       "published": "2026-12-14T13:31+08:00",
       "publisher": "PANews"
-    },
-    {
-      "market": "美股",
-      "title": "甲骨文美光財報來襲！Fed升息衝擊美股 AI交易能否扛住新一輪考驗？ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01V1MtSTlMNXZwR0NEUVp1Nms5ejZrcXRkdGhXbFN2Z244c1JDVHpQNVI1Z25DcDhJTllseHdfQ3RaY2tNVTJVSjFGVQ?oc=5",
-      "published": "2026-12-14T13:02+08:00",
-      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -283,6 +283,13 @@
     },
     {
       "market": "美股",
+      "title": "華爾街憂重演2018年Fed鷹派風暴！華許稱不特別關注股市、花旗示警標普500還有10%下跌風險 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10b1U3VEN2TkQwNHMwckdTNDVNOFd6NWs4OUVFNGY3RDAxZ1NDSGluLUEtYzY0VVRRTEtveldwbEROWnFOS2F1RHdUSXJzdVk?oc=5",
+      "published": "2026-12-14T07:55+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
       "title": "本週操盤筆記：美光與甲骨文財報、商務部長國會作證、生產力通膨 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45NTZHaG5vQWZoTWNnLXJuOGY3Vk01M0tpM1IzZmJxOWlla0QzRUlkNGhFbzFoVTU4R0djb2hQN2x6VUo3YXo0V3RCQ2w1U2c?oc=5",
       "published": "2026-12-13T21:50+08:00",
@@ -294,13 +301,6 @@
       "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPbU8xbUExcHByRk1heEhLNFZXSWVQbm5qNU5BZFZZNEFCZURqRW5fM1JUZjllVGVVcVhacEE5SkY0cU9uVFZMLUxISDJ4UHN0SFhuR25zcUtDdV9PcjFqbzVkcllSQ0d1WjJNb1dSNXJPMTZUTVdsc0tPVkw0LUw4cklSdVBMTVBMV2xjU2lsd2dWb3NLb0xrNmZfLWgzNnlsU0hjcnJfU2tCUGRTUVZTNHg1NkdwajdnTzk0U1NuWUlKLV9JYlpDQTlkOGlSeURhaFpCYWVKOS1GU0hFMFRhMmw5eFVFM1UtSmJNYmtsQ2tmTHRTck5NVmVWMDNvWVQ1MUV4TVB5QjlIQVNYUmFnSG1BQ2lFd3NvN0ZVWWY5R3kzYUxiSHptd0NBSVd0ZmpiOHpvYThsYmdxSTFxZVhzcFV5cnNJdG1wT0p3U2hZN19kYmZNWlROTHlCS3NXS2R6YTk4M3UwdGJLMXUwOWpaUGRjSnc3alFyS1N6bkZmcGFPUUQ4amJFREFvNUdXS0tOdTZObFFnZzFxZXNpbEk1ZTVkZ05hQTJaYURTdkpUUVExOGkzV0R1aXpjZUxwaG9Pel9XcDlnbi1NcU5qdHdvcHBxckZBV3pKc2lGcWtXc0dUczIxaEx0M1ctdWg5VUtheTJyQkR3TDlLUHVZS3g4UXJvcVdiQmFHQkE?oc=5",
       "published": "2026-12-13T14:12+08:00",
       "publisher": "Yahoo股市"
-    },
-    {
-      "market": "美股",
-      "title": "美股年底行情告急？下週迎3大關鍵考驗 甲骨文、美光財報成焦點 | 國際要聞 | 全球 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WWHN6MkdLMVNnajFVdzJpOTBLQWMzY2V4clNuMC1UWTBwYW5FMWhTVkNBZ1BpQndRX3JiV2E0ZDNxVklDaUNVOVkxMk4?oc=5",
-      "published": "2026-12-13T06:26+08:00",
-      "publisher": "NOWnews今日新聞"
     }
   ],
   "events": [
@@ -386,7 +386,7 @@
     },
     {
       "symbol": "3708",
-      "company": "上緯投控",
+      "company": "上緯控股",
       "type": "台股法說會",
       "datetime": "2026-12-21T14:00+08:00",
       "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
@@ -753,6 +753,14 @@
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
+      "symbol": "8444",
+      "company": "綠河-KY",
+      "type": "台股法說會",
+      "datetime": "2026-12-22T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
       "symbol": "9929",
       "company": "秋雨",
       "type": "台股法說會",
@@ -773,7 +781,7 @@
       "company": "集盛",
       "type": "台股法說會",
       "datetime": "2026-12-22T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
       "source": "TDCC 公司投資人關係整合平台"
     },
     {
@@ -851,14 +859,6 @@
     {
       "symbol": "6767",
       "company": "台微醫",
-      "type": "台股法說會",
-      "datetime": "2026-12-22T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "7812",
-      "company": "稜研科技*-創",
       "type": "台股法說會",
       "datetime": "2026-12-22T14:30+08:00",
       "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=60",
