@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-22T01:57:10+08:00",
+  "updated_at": "2026-12-22T05:24:23+08:00",
   "news": [
+    {
+      "market": "美股",
+      "title": "華爾街獲利公式今年全失準- 日報 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FRGZYYjVyQmtRMHhLY05IUlJIRFJFYThuRHFicHpMcWU4eXIzQVM5dFIwN1FWTGVqbE9nRVQtTHBHM25nRFd4bXdMS2tyVnJOU0V6MDNKakt3N0k4M2xj?oc=5",
+      "published": "2026-12-22T03:00+08:00",
+      "publisher": "工商時報"
+    },
     {
       "market": "台股",
       "title": "AI主線未斷！半導體只是修正 這6檔年漲幅破60％ - 三立新聞",
@@ -23,11 +30,11 @@
       "publisher": "CMoney投資網誌"
     },
     {
-      "market": "美股",
-      "title": "華爾街獲利公式全失效！抄底不靈、AI股失寵連黃金、美債全成虧損陷阱- 國際 - 工商時報",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yckp5bjd5Mm01YmZmZzAzWlJQc3UyUFVOYTUtTXpqYXpReHJUS1hOMzhTVnlqZ0dBRHN3M3lLNnM1Tjlzb243Wmhnc2dXRTM2RERPZ29WamhkcUQ2REVN?oc=5",
-      "published": "2026-12-21T10:15+08:00",
-      "publisher": "工商時報"
+      "market": "財報新聞",
+      "title": "輝達財報是補藥還毒藥？ 分析師示警短線恐壓回一週 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5bm1NdkVhbjI3bEhYcTdVX2tmY09hNnNUbk0xNzlkVzZlV0tQazh3aDNGb2tDX0VmbDdvenljNXdRRFZNdFROTdIBTEFVX3lxTFBUNks4NUhNejR1TUFjNFFKVU52T2ZwdUFVZGpPdTJWTWs3Tld0SDViREt1M19CU3NGTnduNjJZUEhnbGdqY2pHSkFiRzA?oc=5",
+      "published": "2026-12-21T10:33+08:00",
+      "publisher": "三立新聞"
     },
     {
       "market": "美股",
@@ -66,10 +73,10 @@
     },
     {
       "market": "美股",
-      "title": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zNVpMdVJsVEZIUFRkQmJPbTZidHlYaTJIeUF6Z1ZrT3pSNk5mTHN2ZW05aWFyM01hUEFJSE83ajNhd0FraGxUaWJCVjBUNDg?oc=5",
-      "published": "2026-12-20T07:01+08:00",
-      "publisher": "鉅亨網"
+      "title": "做更好的財經資訊平台下載| 美股 - 鉅亨號",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KTXpJS2lZbThqUHREUlFmZ2U5MHJLYmRGRmZsMktvdnNUazN1RnlRZDk3dHZYY3NOdDNzNHo5M1ZMZk93d2oySQ?oc=5",
+      "published": "2026-12-19T15:18+08:00",
+      "publisher": "鉅亨號"
     },
     {
       "market": "美股",
@@ -91,6 +98,13 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaHAyRmY1RnR6NF9SNmRHbnlWVzdRRllTOThWa2JnR1k5OG5kVWpZcFZRdVg0MlR0VmpUU3YwMzFtT3c3WXhQSG9ybnAyak0?oc=5",
       "published": "2026-12-19T08:00+08:00",
       "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "科技股持續領漲 美股收紅、那指勁揚1.92% - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS2g3OEdvdjhJSFN6SGo1b3l3eEFoRlR3R1luVEJJTkg2MHJaVW9UYXJoazgweVhxVmc3S042SEZ5OC15ZzJ1dHM2OTZFMy1iVktvRnphV1kyR2ljX2luRzlpczN0b3h4b1hnbnQteTlreDFpWVJrbzBjMDBIcWZTb3JMOTczTXdUYm9rRWF5ZVQ1c2V6bGwyTlZWWVU5WEs2TkU1U0dEaTVXbUp3ZllUMExIRjdKN0w3MXhWem1HcUloVm94cE1yenIwTjlaU181WklPakg4emhvOVpMakhhT240VUJibWNjcDdncGRWTXU4eFdtZzVjb1RmV0lkR01CYTBDMFVMMzJ6bEpvYmE0?oc=5",
+      "published": "2026-12-19T06:04+08:00",
+      "publisher": "Yahoo新聞"
     },
     {
       "market": "美股",
@@ -171,17 +185,17 @@
     },
     {
       "market": "美股",
-      "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5% 美光、SanDisk齊噴 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kMjdpaEZqV0Z0d2Noc2l3NWh2ckJ5UEVZSUFsZEhOQkNyX2ZSX3hUQ0hxWDQzR2huNlhERlNHUFF2T3NZUi1Zd3JrU05KWmM?oc=5",
-      "published": "2026-12-17T06:02+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
       "title": "【即時新聞】AI資安危機成華爾街最大擔憂！SPDR標普銀行ETF(KBE)重挫近14%，輝達(NVDA)領跌科技股 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU5FQUx6TlBkTHZjNExRSl9OWTlHT191UzJLdzgxSWZiLVhqdlpwd0Zma0lSZWM0eTg1Z0lGaUVaUU4wRkFhTUppR3BoUUJWTGJyVzVqY0pSZ293WVI3QlJKeDk5UVNyWElMellBWE1SUUI0SVdRaHNZUkV0aTFHOXphMnBTNnAteXJHc0pjWEc?oc=5",
       "published": "2026-12-17T00:57+08:00",
       "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "美股",
+      "title": "曾預警美國8次經濟衰退債市這項王牌指標如今嚇不了華爾街美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTG1YTDhtRUNJMUVMMkNXbldZNVpmbWs5b2wtMF9YQWdfMy1ZZ0JON3hUNFlxcDM3UGhHci1SNDFZTVFsR21yNmtvM3hhdlFkOENWWjAxTFpvT2NnZ1Fnclc4TUV6RDZyaVU4amtZR3ZXazJlZGdjbTh6ZGVvTG9MdVJtdkU0RzZI?oc=5",
+      "published": "2026-12-17T00:06+08:00",
+      "publisher": "AAstocks"
     },
     {
       "market": "台股",
@@ -215,7 +229,7 @@
       "market": "美股",
       "title": "AI前景不明與升息隱憂夾擊 美股反彈無力全面重挫 - 民視財經網",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYldRanBkalllTVE5SWxPaG9rYkg4T1J1OUxYSmNzaWtVQUVJaW43UERsdnRkWkRUNngxR2M5TTJPMzBJTUlqbFl2bENxZFpEM1lPZTlWYjRKWmFVQkFqOUhUWFNCUQ?oc=5",
-      "published": "2026-12-16T06:10+08:00",
+      "published": "2026-12-16T06:56+08:00",
       "publisher": "民視財經網"
     },
     {
@@ -223,6 +237,13 @@
       "title": "台股韓股領先全球！新興市場拚連3年勝美股 美國資金卻仍死守本土 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZeDVraUEyZkRmQ2o1eGJFamhJb3cwVnBmVHJYTXhDbjl6OG55a3VwU21zYkFJVmVvLTRTbGpsZWI2NUliUHFwZ1ZVU254ZWs?oc=5",
       "published": "2026-12-16T06:09+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元 創逾一年半新低 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXSDdrb0FvLVNGZV9CaVlZZW9ZeEhucURzSlBpWFBmZkk2QVdUY3hMMGIyUDBMQXFiLW1KbEhCbncxTzgxek5EcEpMdUxuQ3c?oc=5",
+      "published": "2026-12-16T06:01+08:00",
       "publisher": "鉅亨網"
     },
     {
@@ -261,13 +282,6 @@
       "publisher": "vocus.cc"
     },
     {
-      "market": "美股",
-      "title": "〈財報〉甲骨文雲端基建營收暴增146%！德州AI資料中心提前完工 盤後應聲漲 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EUk5JNlB6ZXFjUmh5QnU4cDJUWXFsYTVTeFFWbURNNnI0bTdzc0I0ZHUyZFdLcmFjVFFXSUVIUC0zMHF5bWZoeVJRN2xzNXc?oc=5",
-      "published": "2026-12-15T16:45+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
       "market": "財報新聞",
       "title": "長榮海運（2603）做什麼？跑全球貨櫃航線收運費，獲利隨運價大起大落 - 口袋證券",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZ05PZzFNbGxPTTIwUUhGME9YYVFEWTlDaEpObmFxNDdubkYtSVBObUZqUGM1WDBsUVlIZ2RlVHVyUjA0SUhRX1RVVW9vSF9xbHpUaG53?oc=5",
@@ -276,16 +290,9 @@
     },
     {
       "market": "美股",
-      "title": "BiyaPay研究院觀察｜美股全線回落、港股大模型走強，本周美光財報與零售數據怎麼看？ - 鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kVEhYeUg2Vi1zZXlHVnE2OW1heU1VREJadkFtZVhyZlAtb1VvS1gwXzVvVU1ZR2xpcG9XNE9MQXBidGRTQ0thZw?oc=5",
-      "published": "2026-12-15T11:14+08:00",
-      "publisher": "鉅亨號"
-    },
-    {
-      "market": "美股",
-      "title": "AI債務風險指標回落！甲骨文財報優於預期 5年期CDS利差創12月3日以來最低 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJMkI1SnU4QV9XUmtCSi1OV2xzMU5pdGxDWGdQblVVVEhYdmZwWTBGLWNkMzVDVXd4N0hlbkdBa2daNVEzRWxKdlZ5cVlOUUU?oc=5",
-      "published": "2026-12-15T08:31+08:00",
+      "title": "甲骨文財報難消AI疑慮！亞股挫跌至近三周新低 避險資金湧入美元、美債 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1ZUY5b1o2SDBxdEh0em5XbjlrZUE1UjJnR3FmbVQybWhyYkVvTUx0aEFvSm9wTTYzQkRNN0c5ZTFUYnZ6c3BKWmxubmZQTjA?oc=5",
+      "published": "2026-12-15T12:10+08:00",
       "publisher": "鉅亨網"
     },
     {
