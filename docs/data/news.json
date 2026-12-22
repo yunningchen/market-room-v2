@@ -1,12 +1,19 @@
 {
-  "updated_at": "2026-12-22T12:30:06+08:00",
+  "updated_at": "2026-12-22T14:47:50+08:00",
   "news": [
     {
-      "market": "美股",
-      "title": "美光股價連跌、DRAM卻估單季漲50%！三大理由行情還沒完 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10MWpLYUR2dG5PWkJuN3JreVpnWHNkclZtcGlBbWgzMUVlcC1CUU1HQlNqbm1GVThjbWtYMC1aeFN5T3lySzBOUXBadHhhWms?oc=5",
-      "published": "2026-12-22T09:40+08:00",
+      "market": "台股",
+      "title": "全球經濟指標 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
+      "published": "2026-12-22T13:07+08:00",
       "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "金融熱議》今年備受AI重挫的軟體股，明年有望反彈！ 瑞穗點名這六檔股票為首選 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00RTVMdHJYT0V0N3ZZSlFodm1LTm40enZDbEZHUllQUXI3eEhjZ1Vfa2hnaWdCcmNGNmhCNTZ3d1lXaDFyZkNReUlTNklXUQ?oc=5",
+      "published": "2026-12-22T12:40+08:00",
+      "publisher": "風傳媒"
     },
     {
       "market": "財報新聞",
@@ -21,6 +28,13 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FRGZYYjVyQmtRMHhLY05IUlJIRFJFYThuRHFicHpMcWU4eXIzQVM5dFIwN1FWTGVqbE9nRVQtTHBHM25nRFd4bXdMS2tyVnJOU0V6MDNKakt3N0k4M2xj?oc=5",
       "published": "2026-12-22T03:00+08:00",
       "publisher": "工商時報"
+    },
+    {
+      "market": "美股",
+      "title": "〈美股早盤〉年末行情有戲？科技股帶隊走高 三大指數挑戰連四漲 - Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOSHE5dzBFemtHdFIxOGVnV3Z6cXJWWnJLVVNNT2ZoRUZRT0h3aEU4elJOWURxMlpzVHhGSU5IQzZzcFlKdXpmcHQwYWZFRmdmV2R6Z0tzNGxwM2lCSFdWZFo1dDB2MjMyTkxycU13Wjd0cDlZSHBObzlBckpHX0pSaW10aW10QXVPNVFJUGpGeTNvUi16NTQxMjhsOG9zTkRjUTQ4SlpSR0x0elg4M3BZMzdSRXc2MTM5dkhYX2pGUzRSWHh1elE4ekNqMHNVTXJUcDV0WUZiWVpTUkNMVnU3Q1dGUlJtcGdEYVl0QWxCNUptR2dHaDJCSkc3dkJvQTdPNUtvMkdpOGxidHlGUk9oMjBBVWlpMFdUSGV4Tko1NjVHYWpxVnhiNFFsanoyQ1BjSDVaZWQ5M3NNaDNOYlRVbWYtQk55NVEtU3AzdDRzcHZGMlpnWUNrOVo1SXRZMWdDdHNwVENtYUZJeVpOdXRRalNmWjhCYV9WMEpLY1hDdjYtSDZhaXNTY3RJMlBuenlTMXRTQWRqb1k5dw?oc=5",
+      "published": "2026-12-21T22:39+08:00",
+      "publisher": "Yahoo 財經"
     },
     {
       "market": "台股",
@@ -42,13 +56,6 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPajdtWlJ4T253enZLTU0welBDbEMzWklhVDJDVWZQYTB5SHpLMnBMdHpoZGJUenpPZ2xQODg2c2djVzFDVmdudEZzc2hZMkhMS0VHRkJJUmdXZ2Fuc2tyY0k4NFZ4djdsQWlqWWNUcVNHMDRpZFl2UG0tVjVNd2NEVWR1UkFReEVYUGlzVVdldUo?oc=5",
       "published": "2026-12-21T13:59+08:00",
       "publisher": "CMoney投資網誌"
-    },
-    {
-      "market": "財報新聞",
-      "title": "PQC 概念股有哪些？銀行加速後量子密碼升級，9 家台美股商機解析 - 口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSc18wdEVvU0p1bk1ZdVV6UlhLc2oxTjFMTGpURG0xcEI2cHhCNDAwYXhPQlFBUmFBeE95NUM5Zlh2UHI5eWJnTmxWWWtWcHVMLXdUdU9FSVh0T21YYWVtaWVJU1REZw?oc=5",
-      "published": "2026-12-21T11:34+08:00",
-      "publisher": "口袋證券"
     },
     {
       "market": "財報新聞",
@@ -80,7 +87,7 @@
     },
     {
       "market": "財報新聞",
-      "title": "(6215)和椿法說會 2026/12、和椿財報、和椿展望、和椿投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
+      "title": "(6215)和椿法說會 2026/12、和椿財報、和椿展望、和椿財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1U2RJSTJDcUZYR0V2MENMb1JHV01lZnptRExUVTJWd05aQk5IQ0huTVdORU9jcDRMZHBvWnNtai03Y19GX3p4R1pvRnpaaVAwa3pKTUcybkxGS1ptb1HSAWNBVV95cUxQeWxURlJQQ3pTNGVBLXQ5U19yVjQ5VHV1N2E4TFVCcE5MVkdURm5QbkZReklyYzRhR08wRWJCOTZ0cFVsYjBnTm50bjM4dnN4RWJXM2N6Tk9yWW5kUzZidmVXQkk?oc=5",
       "published": "2026-12-20T20:59+08:00",
       "publisher": "vocus.cc"
@@ -115,6 +122,13 @@
     },
     {
       "market": "美股",
+      "title": "Anthropic上市以來飆87%！股價創新高 已超越華爾街平均目標價 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yNm85SmJXOG4zbHVJbmlDeF8wazE4U1d5QVpMMW1TOW9tNTJreW1YVWxLRGQ0b3dZaGNTYlJkRmtMY2M0c0pRalA2eGh3UGM?oc=5",
+      "published": "2026-12-19T09:40+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
       "title": "美股重點新聞摘要2026年12月18日 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaHAyRmY1RnR6NF9SNmRHbnlWVzdRRllTOThWa2JnR1k5OG5kVWpZcFZRdVg0MlR0VmpUU3YwMzFtT3c3WXhQSG9ybnAyak0?oc=5",
       "published": "2026-12-19T08:00+08:00",
@@ -136,9 +150,23 @@
     },
     {
       "market": "美股",
-      "title": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4Wll4d1ZnM01PUHUzblNGblhubWRUWG5ManQ3Y1phVEhMSDhkYnd2UThXd0RKRXNlSU9rbGpwX3V1M3poOGI2dXlLZkZJYWM?oc=5",
-      "published": "2026-12-18T04:01+08:00",
+      "title": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升 - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktoa0dJeGNxMEw2bDlINVJadk1QQ21HcjItOHVBZERGTHZCSU1fZFNaR28xLTFzOTlSY0drVFpjT1RycEtxY3JtU09XQjktRDdNNDF2Rmlnei1DejRDVmZuT3pjajNmR01BS3haSndlZnNCb2lKSV9hQ3JUX0djTjd0dEpxSWRkc2xfWEJRUURmZFZ2ZkFKT0FqSGRfdWM?oc=5",
+      "published": "2026-12-18T04:00+08:00",
+      "publisher": "AAstocks"
+    },
+    {
+      "market": "美股",
+      "title": "輝達飆漲10%，AI晶片股領軍，華爾街連兩日收紅 - BigGo 財經",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GLXNIaW9FdDVEYkdXYnNEYVY0ckxXRElLaFN4WnNRblhhS0lvd0otbkNScGdjM203eUlySDY5bklKVXN2Sk1mSGwzcmgzQTU1em13WnVmeTlpdFhPc2J2WC1xMzdyVUtrUUNqeVlZTXNQN0lKN2htYml3?oc=5",
+      "published": "2026-12-18T00:25+08:00",
+      "publisher": "BigGo 財經"
+    },
+    {
+      "market": "美股",
+      "title": "Fed明年還要升息幾次？哈瑪克估還需數次 古爾斯比憂AI熱潮推高物價 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55ME9JcmhEc056WVUtSGJYLTVFUnpJTi1FbW1WN1p6cmQtOHdLU1JGRC1QX2lQZ1VhSmd6RWxvR2lFbWFlMjNqUElBNklrbVU?oc=5",
+      "published": "2026-12-18T00:00+08:00",
       "publisher": "鉅亨網"
     },
     {
@@ -192,13 +220,6 @@
     },
     {
       "market": "美股",
-      "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5% 美光、SanDisk齊噴 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kMjdpaEZqV0Z0d2Noc2l3NWh2ckJ5UEVZSUFsZEhOQkNyX2ZSX3hUQ0hxWDQzR2huNlhERlNHUFF2T3NZUi1Zd3JrU05KWmM?oc=5",
-      "published": "2026-12-17T06:02+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
       "title": "【即時新聞】AI資安危機成華爾街最大擔憂！SPDR標普銀行ETF(KBE)重挫近14%，輝達(NVDA)領跌科技股 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByT3RiY2pXbXdkeDZ6cEF5VWxpUTRCTzM0a3JfZkxTTE5CWTc1N1ZJQjF0bzZGV3lZNVkzZW5GQ3J0U0ZVTmVlTHJEajlJR2ZhdHZka3pOU3NsUkVNdmhQRkRGTkNPUjg?oc=5",
       "published": "2026-12-17T00:57+08:00",
@@ -210,13 +231,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKZGxrZWRMak5IUGhxeU1RYnMydWFzekZ1Q2FsSG05YzlmOERBRmJTSHhxMkdkVHJpYzNvejRDUDRXUS1qeWFEN3Q4VXVrQ00?oc=5",
       "published": "2026-12-17T00:31+08:00",
       "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "曾預警美國8次經濟衰退債市這項王牌指標如今嚇不了華爾街美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTG1YTDhtRUNJMUVMMkNXbldZNVpmbWs5b2wtMF9YQWdfMy1ZZ0JON3hUNFlxcDM3UGhHci1SNDFZTVFsR21yNmtvM3hhdlFkOENWWjAxTFpvT2NnZ1Fnclc4TUV6RDZyaVU4amtZR3ZXazJlZGdjbTh6ZGVvTG9MdVJtdkU0RzZI?oc=5",
-      "published": "2026-12-17T00:06+08:00",
-      "publisher": "AAstocks"
     },
     {
       "market": "台股",
@@ -255,13 +269,6 @@
     },
     {
       "market": "美股",
-      "title": "AI前景不明與升息隱憂夾擊 美股反彈無力全面重挫 - 民視財經網",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYldRanBkalllTVE5SWxPaG9rYkg4T1J1OUxYSmNzaWtVQUVJaW43UERsdnRkWkRUNngxR2M5TTJPMzBJTUlqbFl2bENxZFpEM1lPZTlWYjRKWmFVQkFqOUhUWFNCUQ?oc=5",
-      "published": "2026-12-16T06:56+08:00",
-      "publisher": "民視財經網"
-    },
-    {
-      "market": "美股",
       "title": "台股韓股領先全球！新興市場拚連3年勝美股 美國資金卻仍死守本土 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZeDVraUEyZkRmQ2o1eGJFamhJb3cwVnBmVHJYTXhDbjl6OG55a3VwU21zYkFJVmVvLTRTbGpsZWI2NUliUHFwZ1ZVU254ZWs?oc=5",
       "published": "2026-12-16T06:09+08:00",
@@ -269,15 +276,15 @@
     },
     {
       "market": "美股",
-      "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元 創逾一年半新低 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXSDdrb0FvLVNGZV9CaVlZZW9ZeEhucURzSlBpWFBmZkk2QVdUY3hMMGIyUDBMQXFiLW1KbEhCbncxTzgxek5EcEpMdUxuQ3c?oc=5",
+      "title": "抄底散戶集體被套！為何美股年末行情「爽約」？耶誕老人不來了？ - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56d1dfVVkyaGZxdmRJLVZwRU9pT1M1LXVrdDBtd0FGZlFCTktocDhXRWtYUG1RM3FJSTczWDc2ZThNWjhYRzhMNWsyZU5zYUE?oc=5",
       "published": "2026-12-16T06:01+08:00",
       "publisher": "鉅亨網"
     },
     {
       "market": "美股",
-      "title": "抄底散戶集體被套！為何美股年末行情「爽約」？耶誕老人不來了？ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56d1dfVVkyaGZxdmRJLVZwRU9pT1M1LXVrdDBtd0FGZlFCTktocDhXRWtYUG1RM3FJSTczWDc2ZThNWjhYRzhMNWsyZU5zYUE?oc=5",
+      "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元 創逾一年半新低 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXSDdrb0FvLVNGZV9CaVlZZW9ZeEhucURzSlBpWFBmZkk2QVdUY3hMMGIyUDBMQXFiLW1KbEhCbncxTzgxek5EcEpMdUxuQ3c?oc=5",
       "published": "2026-12-16T06:01+08:00",
       "publisher": "鉅亨網"
     },
@@ -336,13 +343,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EZ05PZzFNbGxPTTIwUUhGME9YYVFEWTlDaEpObmFxNDdubkYtSVBObUZqUGM1WDBsUVlIZ2RlVHVyUjA0SUhRX1RVVW9vSF9xbHpUaG53?oc=5",
       "published": "2026-12-15T16:00+08:00",
       "publisher": "口袋證券"
-    },
-    {
-      "market": "美股",
-      "title": "聯準會鷹派+科技股拋售華爾街憂慮美股重現2018年底暴跌行情美股US Stocks Quote - 外圍新聞內容Golbal News Content - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbWFCR3pzOC0xdHhsNGN4VWRVODliT1BBMWpVZ0tGeVJib3dDQm4yZFNaTHIyYUw1alRkdVlsdHNnS1dzSzR1ZWowSVNwLWM0WW9LMngzV3lBTGwxamVXR0dtd1Bhck5FUFhLNG5IQ3ptYklHbkkwTzhyazNIbC1QUVlDTUMxcFZE?oc=5",
-      "published": "2026-12-15T15:50+08:00",
-      "publisher": "AAstocks"
     }
   ],
   "events": [
