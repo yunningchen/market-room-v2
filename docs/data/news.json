@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:45:08+08:00",
+  "updated_at": "2026-12-23T14:07:56+08:00",
   "news": [
     {
       "market": "財報新聞",
@@ -17,10 +17,10 @@
     },
     {
       "market": "美股",
-      "title": "利率戰火延燒華爾街：聯準會猶豫不升息、債市先崩後彈 美股金融股風險大洗牌 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZG1WbFN4cHhlbG5Ga2FPSlZnM1V4dTlPUXo2dTdjOEFCM3Zwcjd1VXVSRUhsNGZMS0Q0M2FCa1RxeG5SLVFOekh0ZVFBcUFWWEdqay1HUlZfRW9BdHRQekxzLXVHY1RMUlVxNXhsSy1wVDVud2puR3BQRjZ4elhKdjhGVExsRGI5VDQtcnhn?oc=5",
-      "published": "2026-12-22T23:54+08:00",
-      "publisher": "CMoney投資網誌"
+      "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅 - Yahoo 財經",
+      "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNbF9EWExMNk9nckFIOFk2UWhCaVdIcFVHelEyQ0tFRnJ6a1NnSnpCWmlfelgzeXBOUWdnV3YxeGI0bzNqQndiZkFmblQtSjRDakU0c0N5ZlRvX05TeE5RQWZGejhkTFdqc1B2a2ZlSHczRDlXVlhwdzlxeHpidXVCODk2RUJjaWNUcVFjYUlCT2FIblVJUFZRaDFCU0V0OWpPaUoxYndsaDNlTGRBbFlUZEcwZWItV3BvN1VsYV9IblpON01zc0t5UEFTdml3YTNmaGFqUUFJd3FxODlDdGNrOTd6VXprZTVwSF90SFU0Y0RyamJzQUo0b0tjck9Yd1F3eWo3Q0liWlNucEpZckpHbEh4R1p6dUtLMV9PZkx0RnF0MTVYWUN6UENjd2pDQlpBN2tlRnR2Y0EtRW9rYk42OWlTc1BfdnV4YTQ3S2JMeE42cDRJZFlMakJNNzZwSVdxYUNzWHZEc1Z5TVNZX0VfODZTWTRCYUxZOWlqekNMYmt6TEhqREJB?oc=5",
+      "published": "2026-12-23T06:11+08:00",
+      "publisher": "Yahoo 財經"
     },
     {
       "market": "財報新聞",
@@ -80,10 +80,31 @@
     },
     {
       "market": "美股",
+      "title": "美股強漲帶動！日經盤中飆逾900點 韓股重返5200點 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81Ny0yNUZuWGpPYnBVUjA0UThLMUpHUTBqall1TFMwQTlnT0VMNUpXZjltTXpaUF9ZTWd0NW1mRjFaT0E2ajhTMDc1ZzNwUTg?oc=5",
+      "published": "2026-12-21T10:06+08:00",
+      "publisher": "TVBS新聞"
+    },
+    {
+      "market": "美股",
       "title": "華爾街舊交易法則集體挫敗？逢低買進、追科技股、黃金、美債避險皆失靈 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95LUtOSnlrYnU3UTdscmF5QXNCWVNKUG9CMmVJTU9Tcy14dW1DOVhDQ1g3cEZwUDZyRVU2bU56R2VZZ0JZOE92NzBJZjI5Q28?oc=5",
       "published": "2026-12-21T06:30+08:00",
       "publisher": "鉅亨網"
+    },
+    {
+      "market": "財報新聞",
+      "title": "(6215)和椿法說會 2026/12、和椿財報、和椿展望、和椿財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1U2RJSTJDcUZYR0V2MENMb1JHV01lZnptRExUVTJWd05aQk5IQ0huTVdORU9jcDRMZHBvWnNtai03Y19GX3p4R1pvRnpaaVAwa3pKTUcybkxGS1ptb1HSAWNBVV95cUxQeWxURlJQQ3pTNGVBLXQ5U19yVjQ5VHV1N2E4TFVCcE5MVkdURm5QbkZReklyYzRhR08wRWJCOTZ0cFVsYjBnTm50bjM4dnN4RWJXM2N6Tk9yWW5kUzZidmVXQkk?oc=5",
+      "published": "2026-12-20T23:29+08:00",
+      "publisher": "vocus.cc"
+    },
+    {
+      "market": "財報新聞",
+      "title": "(3055)蔚華科法說會 2026/12、蔚華科財報、蔚華科展望、蔚華科財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LSVdfTnZhVlRZdmt4RVlZQ3NsZ1ZtblpfQW8xbFlVVERXRFg2U3ZrelU5ZHNqRWJLWDRZVlFqaXd6N1ZraVp4MzE1aTRVTzMydWt0T19PQkdYa1F6c1HSAWNBVV95cUxQMmxsVlh2Z1Rlb0dWdDhKWmpOckhnekhudWVGU0tHcDhaOEVBTGdQTjBqbHljeldDQVFBcHFTdUZXLW9WTlNmaGdEem40cjNqOW1VeG1kRW5ZLUF2c1p6ZDdhX1k?oc=5",
+      "published": "2026-12-20T23:26+08:00",
+      "publisher": "vocus.cc"
     },
     {
       "market": "財報新聞",
@@ -100,24 +121,17 @@
       "publisher": "vocus.cc"
     },
     {
-      "market": "財報新聞",
-      "title": "(6215)和椿法說會 2026/12、和椿財報、和椿展望、和椿財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1U2RJSTJDcUZYR0V2MENMb1JHV01lZnptRExUVTJWd05aQk5IQ0huTVdORU9jcDRMZHBvWnNtai03Y19GX3p4R1pvRnpaaVAwa3pKTUcybkxGS1ptb1HSAWNBVV95cUxQeWxURlJQQ3pTNGVBLXQ5U19yVjQ5VHV1N2E4TFVCcE5MVkdURm5QbkZReklyYzRhR08wRWJCOTZ0cFVsYjBnTm50bjM4dnN4RWJXM2N6Tk9yWW5kUzZidmVXQkk?oc=5",
-      "published": "2026-12-20T20:59+08:00",
-      "publisher": "vocus.cc"
-    },
-    {
-      "market": "財報新聞",
-      "title": "(3055)蔚華科法說會 2026/12、蔚華科財報、蔚華科展望、蔚華科財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LSVdfTnZhVlRZdmt4RVlZQ3NsZ1ZtblpfQW8xbFlVVERXRFg2U3ZrelU5ZHNqRWJLWDRZVlFqaXd6N1ZraVp4MzE1aTRVTzMydWt0T19PQkdYa1F6c1HSAWNBVV95cUxQMmxsVlh2Z1Rlb0dWdDhKWmpOckhnekhudWVGU0tHcDhaOEVBTGdQTjBqbHljeldDQVFBcHFTdUZXLW9WTlNmaGdEem40cjNqOW1VeG1kRW5ZLUF2c1p6ZDdhX1k?oc=5",
-      "published": "2026-12-20T20:10+08:00",
-      "publisher": "vocus.cc"
-    },
-    {
       "market": "美股",
       "title": "【即時新聞】美光(MU)財報示警大跌6.2%，AI與科技股領軍美股連三日反彈 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaXZSSHFMRUJGNEh2Sk9YRzB6eFFpTVJ6V2c2VkdYYkI4OEVNRnJkSUFPMjBmRXg2dHdWUkwtbk9BVENOSUUtQl9CbktYcVhvVndQeGl6c3JrQzlJaFdvRGV6ZE51RlN4amJZbDNVMUU4WkxGY0RHcmZtZzZKbktvOXFka2hoaDhQU1lOMjh3SzQ?oc=5",
       "published": "2026-12-20T17:42+08:00",
+      "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "美股",
+      "title": "【即時新聞】那指單週大漲5.5%！美光(MU)財報報喜卻跌逾6%，華爾街擔憂後續成長力道-川爺講美股 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0g3SFp5SWNGbHBCS05pTWdpV291OTdIT2FWQWFGcHQzNG9CZk51Wmw1dWdrTEVUekdNd0FzbU1nTmlDMzdGbThfbllPUEVQMTE1V1VPZVVKNVlSaWI5VmxQWFJiVWpuaUtwcmRYZTZnODBHTVAtWmF2QVcxTGdpSFkxTQ?oc=5",
+      "published": "2026-12-20T17:30+08:00",
       "publisher": "CMoney投資網誌"
     },
     {
@@ -143,10 +157,10 @@
     },
     {
       "market": "美股",
-      "title": "美光明年HBM賣光了！股價為何還跌？華爾街盯上2028年 - AAstocks",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSTJQVWdmaDlwT2M5bk5VbEJyZTVTNGg5SzFXNHZUNkVqUHhidzRfemlSc2Iwd3VLcHV0V0cwUG0xUWNRZWtZUFFpc2lOa1FfaHI5S2ZteF9FRWhQM04tMnNkNUlvczVXc3JNTlZydjM5RmZRZmN5akFqTDV4Z29mbWlRWlc1ZS02V2FVc09vZw?oc=5",
+      "title": "美光明年HBM賣光了！股價為何還跌？華爾街盯上2028年 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93V1doalRFZEJKTGhiZ0ZYWFVHakMxVnRvWXl1M2VUNThiZEY3a0lOQlBERUs3d1RkN3JVVXVsT3lNMjMtOHdUZzlCaVlGTHc?oc=5",
       "published": "2026-12-18T23:00+08:00",
-      "publisher": "AAstocks"
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -202,13 +216,6 @@
       "title": "AI泡沫還是世紀抄底？華爾街大咖押注「恐慌行情」重塑科技股命運 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaEk1MWhYdk1TVF9UYVpvT2FMM0tUT2RyQXlFT3NYU09DNGpvWVVwc0ZwM0N0VUloR3p5d0JZaGkwRDhQVUFRVTZaZkw5T29KZ2xkcjlxc2ttOFJhYTBsNFRLMUlGMVFES0dPamdFeUo0Sk5QLU9uaV8wa051MU9xWHpaWXZIMjVfbmpiTE9R?oc=5",
       "published": "2026-12-17T19:01+08:00",
-      "publisher": "CMoney投資網誌"
-    },
-    {
-      "market": "美股",
-      "title": "【即時新聞】美光(MU)奪蘋果85億美元合約股價飆逾7%，分析師示警美股死貓反彈恐陷AI泡沫-川爺講美股 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPejFIRkVuemgxRWc1YWxKRUJ3R1ZUX21lb2NDLVBrU3M1M2xickRvVld2eU15WmFlaFlzUWxacWZoVndCRnVKbE1LcnR1VzJ3ejJreWR2MGluN2xLWl9WNnZSNHU0RmZkdGRnejF4QzhlTnNnNUYtaEJaVHA3NXljVG9tMA?oc=5",
-      "published": "2026-12-17T12:56+08:00",
       "publisher": "CMoney投資網誌"
     },
     {
