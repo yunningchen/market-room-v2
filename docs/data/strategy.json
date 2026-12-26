@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-25T17:17:02.561359+00:00",
-  "total_ranking": 6829,
+  "generated_utc": "2026-12-26T16:16:39.368886+00:00",
+  "total_ranking": 6828,
   "analyzed": 500,
-  "missing_or_stale_history": 6329,
+  "missing_or_stale_history": 6328,
   "b_count": 0,
   "a_count": 2,
   "note": "Experimental heuristic, not backtested; only stocks with matching daily history are evaluated.",

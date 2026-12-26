@@ -1,15 +1,15 @@
 {
   "market": "US",
-  "generated_utc": "2026-12-25T17:00:34.006188+00:00",
+  "generated_utc": "2026-12-26T15:59:27.220913+00:00",
   "candidate_count": 4926,
   "attempted": 4926,
-  "successful": 4832,
-  "failed": 94,
+  "successful": 4831,
+  "failed": 95,
   "unattempted": 0,
-  "success_rate": 0.9809,
+  "success_rate": 0.9807,
   "history_written": 250,
   "stored_symbols": 6831,
-  "fresh_symbols": 6829,
-  "elapsed_seconds": 988.2,
+  "fresh_symbols": 6828,
+  "elapsed_seconds": 1031.7,
   "note": "7-day retention is not a real-time freshness guarantee. Check each stock date."
 }
