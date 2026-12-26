@@ -1,40 +1,54 @@
 {
-  "updated_at": "2026-12-26T14:01:00+08:00",
+  "updated_at": "2026-12-26T22:56:12+08:00",
   "news": [
     {
-      "market": "美股",
-      "title": "通膨升溫引發升息震撼 華爾街對2027年佈局看法分歧 - 蕃新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHb1hvbjZUQjRfa05adGl1S1VKNnNBTHhoVEZjaTNhUGctcUJFbV94Qmt3cW80MDFOa1BLT1FKZ05HbXFLTjAtWERJNUpKZlNsRVE?oc=5",
-      "published": "2026-12-26T02:48+08:00",
-      "publisher": "蕃新聞"
+      "market": "台股",
+      "title": "墨西哥借AI資料中心熱潮加碼半導體產業，瞄準先進封裝和本土供應鏈 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9rUVV4YW01TXZJVDRCOE01RG5TY0ctMnFGYmtzd3FYUnB3SHh1ZzlOS2VRRkM4bGR6dUVlQ3cyanhrZmw5VzRpaHFVZDd3S3c?oc=5",
+      "published": "2026-12-26T16:05+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
-      "title": "美股Q4財報季將登場 華爾街寄望金融與AI基建股成催化劑 - PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3RNVlVRWklFbzFuQWxTTGM5b0dOMkU4UFBCOUdZY3djNWRVZXBRcGlOVVdCSXFiYmJQLUZvN25BbUZxZ1d3LVhjOURjcUpSTm9PWVJsZVZ3VExIc1VMNXNHenZkZm9ZUENLVzRnQ0Y0bnhoMEZOUk0xVnZNM1FndWU2TWxWZnRWU2xTSg?oc=5",
-      "published": "2026-12-25T17:23+08:00",
-      "publisher": "PChome Online 新聞"
+      "title": "美股點燃耶誕行情 但半導體股走跌 下周關注Fed會議紀錄 | 美股動態 | 國際 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oa3dxU1BLV1Blb240YkJPVE5iNUJZTklsdjNVQUdQZm5zb1JNYUU4OG01aU1yb3FRUDZFaXZqYWZSRGVqU0MzY19sWl8wQnpXQ1otX3JwZ3pVZV9PcDBTUXVtS0EtMmpnd1lrOW9pOU9EYjR3eTdJa1hUSQ?oc=5",
+      "published": "2026-12-26T10:18+08:00",
+      "publisher": "經濟日報"
     },
     {
       "market": "美股",
-      "title": "AI晶片戰火點燃「高利率新常態」：華爾街資金大轉向實體經濟與能源機會 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLTFUNkIwYXRPSjdJbDAxRmZxd3pWV1VyZER4RmZaR21ESUZfNDJXVUdNQ1BqMnFKbzRRR0loa3g4d0JjdXJnQS1HZnUyM3VSU2VJQTAwRWMxbzg4MVNxUHI2bHZBRnpJcU8tb0dkSXVsWWo1dS1jc2pndDE5a0pvOF80blVwNnlwbEdRTmVxWkl3Ylhq?oc=5",
-      "published": "2026-12-25T03:00+08:00",
+      "title": "標普500收7430點聯準會紀要12月30日公布，2026最後4天守得住嗎？ - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vd1BXOUo4dzhMeVR6eWMzZFhGVlBhQ19EUzU4NkZRVm1nc2xMakNjSmhINy1ieDBEU2lnYnpuVmhoVVMxc0kwREdBZloyWVpUUmR1MVM2eTJKVExBdFHSAWNBVV95cUxPbXZyUGZPTlpRZE02cVZJQlhlbjl4MENIS0ZQNWtwQUxyVVpwUkEtNHVyaFhFSnBfSjBRMVluVzh3MW51TFFaM0VZbXlMNEJMR2lMVEVHT0Foc2Z5a29DRmpYNlE?oc=5",
+      "published": "2026-12-26T08:22+08:00",
+      "publisher": "vocus.cc"
+    },
+    {
+      "market": "美股",
+      "title": "美股封關週盯聯準會紀要 市場估2027再升息2碼 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQUmFJMlhNdHNRM0RqZGVtY3hQRkEyUWRRQk9LamIwRzV0d0JSalJVTTh5eXQzZUw2UlhBemM2VTdoNWJqZFV4c2hSS2pHd1AyMi1IM2lKNmkwbG0zek85S1hPMFoxY1NBaUcxdFZzRWl1ajJzUUFpOERFX2JzYUJkRW1oSG1WWlBFVUVtWGNwaTdOSF9oT1hJNV9vcF9MYjQySWxZdGpyQnpReWN6NlcyLVhpaGRDTkl6S1JsZlVHYk12bzBuYkxVZGtDQ3piNWxfWEV0Y1dPaUlpdGczXzV4Zk9GX3h0Sk5nRHZOcGMtVVJQNWMtbWhsX0JPeFV4THdYYllzc3NvU05rNlZpbnpnWEVCS05tdjY5YV9KdlJPZ0Z0YmJPRU1XMXR5b3p2dENXamcw?oc=5",
+      "published": "2026-12-26T06:25+08:00",
+      "publisher": "Yahoo新聞"
+    },
+    {
+      "market": "美股",
+      "title": "PG/Procter & Gamble|美股|盤前盤後股價、歷史股價走勢與公司服務介紹 - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00Z0V0Sks5ZEZGMTlFQW53V0lOODlqV1lmLXBkZG1GYjRqRGhPOUF1UnRrMWFUc2hCNkZrOEh6Z3NjTjZoMFdyUi1Jcnl2RnZxbFE?oc=5",
+      "published": "2026-12-25T21:39+08:00",
       "publisher": "美股放大鏡"
     },
     {
       "market": "美股",
-      "title": "【即時新聞】美股迎聖誕行情標普500指數(SP500)連兩週收紅，AI概念股反彈帶動大盤走揚-川爺講美股 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmJJeFFjZ3ByWl9IVVg4Sk9nT3Z0RnBvWkFXUDl6NVR6WmdOLWRsX3ZsYWVQTVJRTTZacDJhTTRMMk1OaHRtSDFGc01ublF0SjhVLUEyRENmX2pFYW0yOTEyNXVZZU5RcEhqLTJfeHV3Z25yWE50OG5QVTZpeFZqZjB2OA?oc=5",
-      "published": "2026-12-25T02:52+08:00",
-      "publisher": "CMoney投資網誌"
+      "title": "美股Q4財報季將登場 華爾街寄望金融與AI基建股成催化劑 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOMzFVeGIyMUtkS2g1bUxad0c0WGo0aVFHN3R5YUJSMzNlM2duUjZZNUJRdWQ0aURHVHJXNmw2RHJDbVRzNjBzMUNtU0I0Q2JUcHZwbWtVYkpKMzdrbGNOaXNqM0pXZFo3RkFOWFctVFRQbXZqWkJKVHh5Zy1kTEVEUFRMdmhvSG56aHhRd1FtRkFPa1g3ODh1ajhtR3ZFTVpfT0twZVY4OGEwVFd6YkRtRUFxbThUWkZJeWhESFg0a19CUHVRYWs5R0FNTWx2aUpacFBQY2JDOXNMX1lEVS1FYmZtb2ZXcGRENVRCZlpnSkk1cUpzUzVjRjM4VmlVenRPbnJ1N2dlSGdNYmN0c1otLTMtTTRjT1BfejhkczVkY1NPTENhT25wNjdiWjUyWHZQSVpaVVRTdzIzYjdfOUhJcm54REJTLVNtX1ZxTFZnYzEyZmd5M09pamxfb0pwUHB2ZV84NU9SNUxyLVhOcUtiQmFJdUpqNGZuNXhTTA?oc=5",
+      "published": "2026-12-25T17:23+08:00",
+      "publisher": "商傳媒 - SUN MEDIA"
     },
     {
       "market": "美股",
-      "title": "FTC聯手多州出手！欲阻仙帝斯（Cintas）以55億美元併購UniFirst，引發市場震盪-CMoney 研究員 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS3VhSGFYVnVEZnBSR2dwRU9GUmpWOHM5T0o0ZnBIY1c1Q0JOVjVwRDRhYmZ2d0NMaWgyREFwWm9TOUNTa1Q5X1N3MVpzR2xIUkJ2eWFaYTN4Ry1MNVl1VDdVLW1MU3R3UjdrNWo1eU5WTHI0MkVGSzhubHlIOG9hVmMwWGFsSlFOUWFnVzF3?oc=5",
-      "published": "2026-12-24T22:38+08:00",
-      "publisher": "CMoney投資網誌"
+      "title": "台股迎「5大利多、6大利空」試煉　明年Q1仍處餘震期 - ETtoday財經雲",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KeTNkaTFDZHBiX3FManpuNXlQQkZPc3hnRlpkOXRmR1Q1TDgyNUFKT0xnT0lJLTF2X29MY0w4RHBGdGdwc3JxaGFMZE91RU9UNkHSAVBBVV95cUxOUXhOMGtPcl95Zkl2aEtEOHZuZi1BUEJLaUJzU1VlYkJTVlNjc3N3bWpMQVBwei03a1BzVzJONy1Ec3Z5cWV3dl9nNWtZSGJ3RA?oc=5",
+      "published": "2026-12-25T06:05+08:00",
+      "publisher": "ETtoday財經雲"
     },
     {
       "market": "財報新聞",
@@ -49,13 +63,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjVTWjhSajZjUlVKREFza1UzR25mOVN3bW00WHNqUHNtbE1JRzhDXzBnRUhXUGxQNWsycldtbEVYckhTLTFib3pkVzNEQ1Nxam92M01DeEJCX0MxbTk4LWdmMmlTa2dxbk9DaUEyY1FYTWZtLTVybDhRZGhjTUF5WmhlMA?oc=5",
       "published": "2026-12-24T19:57+08:00",
       "publisher": "CMoney投資網誌"
-    },
-    {
-      "market": "美股",
-      "title": "【2026-12-24-美股盤前】休戰延長難掩通膨黏性，薄量反彈下的平安夜半日市攻防 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrR3dxVzRvWmFPeUdyS28tZE1WZGQycl83S0EzN3pjTDg4UlVCTTZrbXd6OS01dFJNTENXNnl1WmpLYUtyekExSjdJa1FtT0FQU0pFZmVFRllpaVBvc0HSAWNBVV95cUxQeXRENzUzWm55WUkxM1l3MkhaV1F2NS02OVJTVXg5c2VNZ3pNV3BNNjhNTG5oSUtiWEZ3RkYyTVpHSjR4ZlBoSjIwRzBHMWZtemhVdEdvTWVXY1dqYW1XTVRBUm8?oc=5",
-      "published": "2026-12-24T18:16+08:00",
-      "publisher": "vocus.cc"
     },
     {
       "market": "美股",
@@ -80,6 +87,13 @@
     },
     {
       "market": "美股",
+      "title": "美股2027年獲利拚雙位數！科技業預估飆逾40%居冠 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2eFAydUkzaC1OYkxLSXNjdFRiSFEwcEtzVHpJa2pzY1gweVpUbEh5UWdQb01wZGNocVZ5STkxLXZBWWotcklLc2JwU09kMU1r0gFWQVVfeXFMUDBVdE1uMzdsYWZsbmhocUljdndmRElaeWRVaDB5R3JrRkdZTEhLZDBTWlR2amI1VkNocUIyc1E1b2lUU2w1NnpBU1YtT1Bybll1UWtpclE?oc=5",
+      "published": "2026-12-24T11:09+08:00",
+      "publisher": "udn"
+    },
+    {
+      "market": "美股",
       "title": "審計獨立性遭疑！FT：黃仁勳婚外情醜聞爆發前幾周 PwC美國主管與其同台暢飲威士忌 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tODAzT1Z4YlBOOEJfTDRBSnlJRmhLb0JXdDJHOWVZYjRNUVQ5U0NWbW90UkNnWVY0WEFIaS0yVHZQaElWaHhPQkVwc2dvV3M?oc=5",
       "published": "2026-12-24T09:10+08:00",
@@ -94,23 +108,58 @@
     },
     {
       "market": "美股",
-      "title": "【即時新聞】輝達(NVDA)重挫近5%！美眾議院通過中國晶片禁令引爆科技股拋售潮 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUTZERzhiUEtWZXdicDRxNzBnejItQ3c5YWx2OERNeUs3R1JJeVJkZkxpN2dMb19nZ0ZRbVRCUzRqSVNac2hGeFZNSWV2cmZKdjQ3eW9BYUtyVVo2d1hZUlVhdnBsdVZWaFhMejJTVnAyODBrU29xWklhcnBXZ2VzMlFPMkNzQmJrN3Z2VlVlR1M?oc=5",
-      "published": "2026-12-23T18:49+08:00",
-      "publisher": "CMoney投資網誌"
+      "title": "記憶體搶到2033年！三星、SK海力士長約延至7年 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxdUxKYkROemF4NjdjbkxKcTduWnNDVDA1S1RZdGRlbUw5NTVObW9HeEd2TDlhcHpSSUNxR0M5MlRfZkQyMXpDSkFOdUZGVDg?oc=5",
+      "published": "2026-12-24T05:58+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "美六大科技巨頭「影子負債」衝上3.8兆美元 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPRjFUN093cWtsZ1h2WlNiTng3OW5jMVF1M0xUcWFOWURZZlAybm5PTEFhRE4yclZsOTlFM1ZJbXNIbnd3NWs1TVhPOTE5TnM?oc=5",
+      "published": "2026-12-23T15:40+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "美股23小時交易需求升溫 元大證、群益證強化複委託新服務 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02SHd4dFBKSjdINm1VQUVCUnhiTjVxXzBtelhQb0h5RDV3VURqVFh3U01YTTQ0WXl5SjZ1aUdEWlhCd2FkMzh0SEQzVUlWU28?oc=5",
+      "published": "2026-12-23T12:18+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "美股喵日報｜2026.12.23｜查理愛吃糖 - 方格子 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1YkJLV25GcTVXSlM5UnZueHhuQzQ5TGF6UmhfYXgyUDVLUjdwS1NLWEF6VXNGdVpQVkExbjI2MWdEMmtkY19Nazk4eWZPYXdnT0h6aUg5OHAzbHpkQ0HSAWNBVV95cUxNNXpDVllNU2VNLWpULW1TZVNzRkFuemRZWkU5QWhETWZHcl9Qd1p2dFU4SkItT0MtS3NzLXhpOXFjVndEbW0tOEU2MFduSVA3QzFpaUNLSG9PLW5aTlZkYzA3TGM?oc=5",
+      "published": "2026-12-23T10:12+08:00",
+      "publisher": "vocus.cc"
     },
     {
       "market": "財報新聞",
-      "title": "📊 2026-12-23 台股盤前早報｜理柴知道:法說最速報! - 方格子 - vocus.cc",
+      "title": "📊 2026-12-23 台股盤前早報 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oems3LWhPZzVka0VUNVNtMGR6VTNDamhnTkdNd3pmcEx4clhKcHdOb2V4NDJUbTQybnVBZnRTV3d2Yko5SFQtODlzSGkwT2JGU19Mbk9CcmRGYnBHMGfSAWNBVV95cUxQN2lpa1l4a1kzZHpwUUttclRIWDg5elNGbFR4clJpbXN2ZnlIV0ltbWFhUlYwTlBSRTMxUVpQRHpsbk1jbEp2dHNNYUdhVi11R0FSekh1RlVneU9oc0NvSUtybWs?oc=5",
       "published": "2026-12-23T08:31+08:00",
       "publisher": "vocus.cc"
+    },
+    {
+      "market": "台股",
+      "title": "下一波美股贏家不只半導體？00924換股名單曝光 4大領域最吸睛 | 文子奇 | 地方新聞 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BZk1mZGZHMW9BbHVValI3NG5rMkRGVjd1M1YtTjZZbGFOREs1YnNVa2k3QktRUFoxcTY2RVlUcjhkazQ1Z1dIY19SMmNRUQ?oc=5",
+      "published": "2026-12-23T08:30+08:00",
+      "publisher": "風傳媒"
     },
     {
       "market": "美股",
       "title": "恐慌指數腰斬、估值回落！花旗：三大壓力減輕 美股反彈仍缺一把火 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mWFpFYzhOQlRLbDM1VWkxLVBWRW9WMW5LWXZsUXJWZWFuZERQYWE5MXBpcy04Nm9OY2Flem1zV0pVbGZOUm5fUHdXcVpVcWM?oc=5",
       "published": "2026-12-23T06:51+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "輝達信評遭降至AA-！標普點名兩大風險 不排除再降級 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hbV83QW9hWHRVcjR2V1BEZUEzYWlzYUlsSnAtYWV4YjV2eTZTSHI0MC1BQTVfZmFDcjUwel9ZbEg3MnBic3dMUWR0Z2xHLUU?oc=5",
+      "published": "2026-12-23T03:09+08:00",
       "publisher": "鉅亨網"
     },
     {
@@ -150,13 +199,6 @@
     },
     {
       "market": "美股",
-      "title": "美股連4漲不是巧合！克萊默揭5大催化劑 輝達、甲骨文成關鍵推手 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4temdzM0tYWEpVVWdoQmJKU0dLQXdLNjJzT3FqN1ZIaElCZjJYQWJIMU5uc1I2Ri13MF9DRUZaRGJGV3YtWi1TR0hOTE9qY1IzSlNqOGNpOHFQNWZrdG9Z0gFkQVVfeXFMUHZ0Z0VJRlN6aG9jMkdjNEFUZVNybHN0a0QzSXI0QXRUanowWHpTakFicEZja0VQazZzSlQxX2ozSXRsMkRMSzdJaExVOTRtUk1yUWdIbzRXMGNlaEZnVTdIcm1PUw?oc=5",
-      "published": "2026-12-22T10:30+08:00",
-      "publisher": "自由財經"
-    },
-    {
-      "market": "美股",
       "title": "美光股價連跌、DRAM卻估單季漲50%！三大理由行情還沒完 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10MWpLYUR2dG5PWkJuN3JreVpnWHNkclZtcGlBbWgzMUVlcC1CUU1HQlNqbm1GVThjbWtYMC1aeFN5T3lySzBOUXBadHhhWms?oc=5",
       "published": "2026-12-22T09:40+08:00",
@@ -175,13 +217,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zLTlnT3Vjdk9ZZmxGeE84MGI2SkRtMVJ0RUVGUmVlNUhJTXh1Ui1pYmZ5UlZWajlKaEk0REVHWTRYQ29CVU0wOVpYSDFqR1k?oc=5",
       "published": "2026-12-22T05:42+08:00",
       "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "【即時新聞】標普500指數(SP500)上看20%漲幅，大摩點名AI與半導體領軍反彈-川爺講美股 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN05tUnJaMlJGXzdCVHRWMkZ3ZFBuNmR6YmZfYXp6MDRzZjVoeVcta1dibnZqRzZkMUphb1lSRnVRZWc5UFVYVFZWVWI0cVcyeC0zZFVSZk1CN1dXbjl6cFFFUG1TLXZDUzZZaFlDLXUtdE5PYmo2Zkl6eGVRWlpFanBKbw?oc=5",
-      "published": "2026-12-22T03:45+08:00",
-      "publisher": "CMoney投資網誌"
     },
     {
       "market": "美股",
@@ -234,10 +269,10 @@
     },
     {
       "market": "美股",
-      "title": "【剛想逃，它就彈給你看】12 月值得期待的兩件事-Alpha's Newsletter - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQWhPV1ViYzZNcXBMYUZmQUhvUFQyZXZKd0ZyTXVPSG95ei1xOENBaUN3V2NkYzZzNE5vcUNzbVVJcjlwQ0E3Wk94RDkzU19JQUlTenBUVjdLME84LXlGLVoxOHRSWm5BbEU3RERFOUpNZ3ZpNzVBOVdoU3RFck9mUEhBSnh2cENHN1Vj?oc=5",
-      "published": "2026-12-21T14:35+08:00",
-      "publisher": "CMoney投資網誌"
+      "title": "【街口投信】股市及債市、台股週報 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWSHJLR1NrMjF0bUFQdXBtUnloYnA4NVYyN0pWaFZ5akRhUVRXaEp1eVFOQ0FDZGlkSGw5TGJFdmFMam9SNkhqTlNaaUxPbFk?oc=5",
+      "published": "2026-12-21T15:54+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -247,11 +282,11 @@
       "publisher": "CMoney投資網誌"
     },
     {
-      "market": "台股",
-      "title": "暫停 交易：東典光電有重大訊息待公布 12月21日起停止買賣 - 品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IVUpBMUlSaU04WENVQ2lnQmxqdmFTdzBfdFdIRFJhaHdWWjFSd1pwVUZqR09NTzJwNmVyZTBQUkxJSGhaLUswcVRqRU1jN28?oc=5",
-      "published": "2026-12-21T09:38+08:00",
-      "publisher": "品傳媒"
+      "market": "美股",
+      "title": "安聯投信2027投資展望：重新校準 駕馭變局 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Q1RCb252TXR2dF85NEh4aGNYWWtXeFgydS1aUUl4VWpCNkJFQ2RDb3U0a0gwbHY5NHlOWVVMUkxjWU9hZ24zbWNjTDJBcHM?oc=5",
+      "published": "2026-12-21T10:10+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -262,14 +297,7 @@
     },
     {
       "market": "財報新聞",
-      "title": "(6215)和椿法說會 2026/12、和椿財報、和椿展望、和椿財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1U2RJSTJDcUZYR0V2MENMb1JHV01lZnptRExUVTJWd05aQk5IQ0huTVdORU9jcDRMZHBvWnNtai03Y19GX3p4R1pvRnpaaVAwa3pKTUcybkxGS1ptb1HSAWNBVV95cUxQeWxURlJQQ3pTNGVBLXQ5U19yVjQ5VHV1N2E4TFVCcE5MVkdURm5QbkZReklyYzRhR08wRWJCOTZ0cFVsYjBnTm50bjM4dnN4RWJXM2N6Tk9yWW5kUzZidmVXQkk?oc=5",
-      "published": "2026-12-20T23:29+08:00",
-      "publisher": "vocus.cc"
-    },
-    {
-      "market": "財報新聞",
-      "title": "(3055)蔚華科法說會 2026/12、蔚華科財報、蔚華科展望、蔚華科財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
+      "title": "(3055)蔚華科法說會 2026/12、蔚華科財報、蔚華科展望、蔚華科財報投資亮點 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LSVdfTnZhVlRZdmt4RVlZQ3NsZ1ZtblpfQW8xbFlVVERXRFg2U3ZrelU5ZHNqRWJLWDRZVlFqaXd6N1ZraVp4MzE1aTRVTzMydWt0T19PQkdYa1F6c1HSAWNBVV95cUxQMmxsVlh2Z1Rlb0dWdDhKWmpOckhnekhudWVGU0tHcDhaOEVBTGdQTjBqbHljeldDQVFBcHFTdUZXLW9WTlNmaGdEem40cjNqOW1VeG1kRW5ZLUF2c1p6ZDdhX1k?oc=5",
       "published": "2026-12-20T23:26+08:00",
       "publisher": "vocus.cc"
@@ -278,7 +306,7 @@
       "market": "財報新聞",
       "title": "(3030)德律法說會 2026/12、德律財報、德律展望、德律投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZTTVQc2lOY3hDZ2RZam5RNVdTQy1PVXN4R2VtbTFDYkhCWV8wbTlNLVd5eGxubEtNOXVVc21TM2IzajN6OEhfcnEzd09BT25WNUhGTDhzeERsRGc0b2fSAWNBVV95cUxNZjZoaGZJS2wxaGxLdWZEZEs2RUhYSWVtdzE3bEVMVEw1cVM4eGI1MGRsWExkX1dHbVlxRmExcUU4WWk5Q3duRFFYaWJGNU5Pa2wzQWZReEwtUnV0OWlId3RqWjg?oc=5",
-      "published": "2026-12-20T21:33+08:00",
+      "published": "2026-12-20T21:35+08:00",
       "publisher": "vocus.cc"
     },
     {
@@ -289,6 +317,13 @@
       "publisher": "鉅亨網"
     },
     {
+      "market": "財報新聞",
+      "title": "(6215)和椿法說會 2026/12、和椿財報、和椿展望、和椿財報投資亮點 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1U2RJSTJDcUZYR0V2MENMb1JHV01lZnptRExUVTJWd05aQk5IQ0huTVdORU9jcDRMZHBvWnNtai03Y19GX3p4R1pvRnpaaVAwa3pKTUcybkxGS1ptb1HSAWNBVV95cUxQeWxURlJQQ3pTNGVBLXQ5U19yVjQ5VHV1N2E4TFVCcE5MVkdURm5QbkZReklyYzRhR08wRWJCOTZ0cFVsYjBnTm50bjM4dnN4RWJXM2N6Tk9yWW5kUzZidmVXQkk?oc=5",
+      "published": "2026-12-20T20:59+08:00",
+      "publisher": "vocus.cc"
+    },
+    {
       "market": "美股",
       "title": "【即時新聞】那指單週大漲5.5%！美光(MU)財報報喜卻跌逾6%，華爾街擔憂後續成長力道-川爺講美股 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN0g3SFp5SWNGbHBCS05pTWdpV291OTdIT2FWQWFGcHQzNG9CZk51Wmw1dWdrTEVUekdNd0FzbU1nTmlDMzdGbThfbllPUEVQMTE1V1VPZVVKNVlSaWI5VmxQWFJiVWpuaUtwcmRYZTZnODBHTVAtWmF2QVcxTGdpSFkxTQ?oc=5",
@@ -297,24 +332,17 @@
     },
     {
       "market": "美股",
-      "title": "台股短線不排除反彈 但能否延續3大關鍵 | NOWNEWS今日新聞 - LINE TODAY",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CYS1fU3I4YzU3MTFDMGdqU0c0TG4zU1VsaS0yOW5ndXRLb2FNWm05RklJdWVNV3pzclJjMFVTMjc1WWp3X3U0Rkx0LTBhb3pKLThpRmZn?oc=5",
-      "published": "2026-12-20T09:50+08:00",
-      "publisher": "LINE TODAY"
+      "title": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100% - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FbnUtWmw2aU5KdGttSzlaeVU4cVhJQ0JhdjM3eFpBaW1Mb1NEckNqSExXd0lNX1l2UjloQnhheXFtT2s1ajJ6R055Nm1XVnc?oc=5",
+      "published": "2026-12-20T17:10+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
-      "title": "【2027實戰劇本】別再猜頂摸底！三情境機率推演、股債配置與四大風險風向球｜chinghung168 - 方格子 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mNERnTTExLUlnNldlUVBYMlhzQ1lqNl9SWXFuZHNGd2JULV9DR0ttdnNSRXFMOFROZEtKSGdrT3hOTTVqVVNoN000Znh5MVpGRHhhUmowYy1aNExRcnfSAWNBVV95cUxPOG5YaG5uUXFlU0xqZlRrRlZsVXFTTjlrU0lsTE5Jd0lhMjEwQU85S0pkMWhvMklYMmo1dV9tNDBSYkRKTzU3X092dzlkZVdjbmRUaFFES3lURTBOc0tQMTlVZlE?oc=5",
-      "published": "2026-12-20T07:00+08:00",
-      "publisher": "vocus.cc"
-    },
-    {
-      "market": "美股",
-      "title": "「貨到364天再付款」輝達給亞馬遜賒帳一年，Anthropic替房東貼息，AI央行的降准降息開始了| 美股 - 鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KTXpJS2lZbThqUHREUlFmZ2U5MHJLYmRGRmZsMktvdnNUazN1RnlRZDk3dHZYY3NOdDNzNHo5M1ZMZk93d2oySQ?oc=5",
-      "published": "2026-12-19T15:18+08:00",
-      "publisher": "鉅亨號"
+      "title": "AI 投資疑慮緩解！美股連三漲期待耶誕行情本周盯PCE物價指數| 全球財經| 全球 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VTjEyU1l1d3dza3BmakVjR05mUEY0ZU5RcHg1NTd1Z3ZidkRfeW9KX29BNzgxOUpCWWxZSk80NWlGdGNvNHRrbHBXR0t5YmpR?oc=5",
+      "published": "2026-12-20T01:51+08:00",
+      "publisher": "udn"
     }
   ],
   "events": [
@@ -629,13 +657,56 @@
       "datetime": "2026-12-30T14:30+08:00",
       "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
       "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "3027",
+      "company": "盛達",
+      "type": "台股法說會",
+      "datetime": "2026-12-31T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2886",
+      "company": "兆豐金",
+      "type": "台股法說會",
+      "datetime": "2027-01-04T09:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2892",
+      "company": "第一金",
+      "type": "台股法說會",
+      "datetime": "2027-01-05T13:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2356",
+      "company": "英業達",
+      "type": "台股法說會",
+      "datetime": "2027-01-06T10:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "1590",
+      "company": "亞德客-KY",
+      "type": "台股法說會",
+      "datetime": "2027-01-06T14:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "1590",
+      "company": "亞德客-KY",
+      "type": "台股法說會",
+      "datetime": "2027-01-07T09:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
+      "source": "TDCC 公司投資人關係整合平台"
     }
   ],
-  "errors": [
-    "台股: HTTPError",
-    "美股: HTTPError",
-    "財報新聞: HTTPError",
-    "TDCC page 40: TimeoutError"
-  ],
+  "errors": [],
   "notes": "新聞為公開 RSS 摘要連結；法說會時間以主辦單位最新公告為準。美股未確認的財報日期不會推測填入。"
 }
