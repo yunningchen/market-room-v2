@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T03:09:39+08:00",
+  "updated_at": "2026-12-26T14:01:00+08:00",
   "news": [
     {
       "market": "美股",
@@ -315,27 +315,6 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1KTXpJS2lZbThqUHREUlFmZ2U5MHJLYmRGRmZsMktvdnNUazN1RnlRZDk3dHZYY3NOdDNzNHo5M1ZMZk93d2oySQ?oc=5",
       "published": "2026-12-19T15:18+08:00",
       "publisher": "鉅亨號"
-    },
-    {
-      "market": "美股",
-      "title": "標普三天強彈6% 耶誕老人行情能否趁勢登場？周三通膨數據是關鍵 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZG1IRGZLaTVEUTg5Tzc1Tkx0SmRQekpqeTRWRWdCODZOZ2ZMNm9KTmpGWW9lNkswQ3pzY08wTmNmYUhpOHhwQkVQdnRid1dJNm1Kdmx6M3I4NEE10gFiQVVfeXFMT2ZobS1LUklMaEVaQl9pV2J4a1dKNWd5ZWJLZXBkdU0yUVkyeFROOXZqUFhNSUdqak5qOFExVzFDM2RzbTEwTmdsMXFLbFJYSlVxSmIyNWQ3WUF3WTB6cnFVamc?oc=5",
-      "published": "2026-12-19T13:23+08:00",
-      "publisher": "經濟日報"
-    },
-    {
-      "market": "美股",
-      "title": "波克夏投資萊納房屋陷虧損！持股逾12% 股價重挫後下一步怎麼走？ - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwQjVKWXRpWGpfUnA3a2NFLTlLMUZaLTNhZ1VTd2xtLW9Pd0lUVlF3TC1GcWRVOGgwY0tqRFVNU3hDOVJpanAtLWxNcG1wZ2s?oc=5",
-      "published": "2026-12-19T11:06+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "美股因 AI 樂觀情緒延續漲勢｜Bloomberg Businessweek - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80NVAxdEhONGNuTWNrT0FPb2NxU3NLcXJIeE42WFhMc3hpeVkxeE1FSTBsUkNPVWxUTVk3TzYxbmpBNGNLSmlKSzloYjV5MkY4Z2lqQU5Gbmg1RnZqZy1DVzFFQQ?oc=5",
-      "published": "2026-12-19T05:50+08:00",
-      "publisher": "BigGo 財經"
     }
   ],
   "events": [
@@ -650,56 +629,13 @@
       "datetime": "2026-12-30T14:30+08:00",
       "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
       "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "3027",
-      "company": "盛達",
-      "type": "台股法說會",
-      "datetime": "2026-12-31T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2886",
-      "company": "兆豐金",
-      "type": "台股法說會",
-      "datetime": "2027-01-04T09:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2892",
-      "company": "第一金",
-      "type": "台股法說會",
-      "datetime": "2027-01-05T13:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "2356",
-      "company": "英業達",
-      "type": "台股法說會",
-      "datetime": "2027-01-06T10:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1590",
-      "company": "亞德客-KY",
-      "type": "台股法說會",
-      "datetime": "2027-01-06T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1590",
-      "company": "亞德客-KY",
-      "type": "台股法說會",
-      "datetime": "2027-01-07T09:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=40",
-      "source": "TDCC 公司投資人關係整合平台"
     }
   ],
-  "errors": [],
+  "errors": [
+    "台股: HTTPError",
+    "美股: HTTPError",
+    "財報新聞: HTTPError",
+    "TDCC page 40: TimeoutError"
+  ],
   "notes": "新聞為公開 RSS 摘要連結；法說會時間以主辦單位最新公告為準。美股未確認的財報日期不會推測填入。"
 }
