@@ -1,12 +1,61 @@
 {
-  "updated_at": "2026-12-30T14:38:55+08:00",
+  "updated_at": "2026-12-31T00:13:09+08:00",
   "news": [
     {
       "market": "美股",
-      "title": "AI贏家換人當 華爾街揭「3產業」 - 鏡週刊Mirror Media",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sOFQ3VV93SEdYMFo3VkUzQkh2SjVET2JNQktkLWhrdG01MV9GdXFXXzZVc2lCakhjMGlQbjZCZzdDeW1BTVNuVFdMdHNQeHllMDFRZXdhaVF5U3VB?oc=5",
-      "published": "2026-12-30T12:51+08:00",
-      "publisher": "鏡週刊Mirror Media"
+      "title": "迎戰2027年CES展與財報周！台股基金12月急殺14.26% 全年仍漲逾2成冠全球 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXYTNZUGNDRFUyR2FPNDlmeDFvVU9rcEt6OFoyQ1JYWVRHT2N6czlwdzA5SzdvVi1yQ2kyZEhLZ2ZFRWFGQmNmRVdNLTUzMWc?oc=5",
+      "published": "2026-12-30T20:10+08:00",
+      "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "AI 股「超級循環」失速？從晶圓封測到華爾街交易，看資金如何在科技風險與殖利率誘惑間重新排隊 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1VxbVlTNjA3cW1BRkxGSDhVakNBVG9RSV9GSE9ZQWptMUtlQW1tREFETS0waFdwazRKZnVkMEk1MkZIZ21oNlF5eV9nN1pPUGptUnJpTVRoekUwZDVNWlExT0JmTW4zZUI0Wk5VbG9Pc21IMjY2WkpGUS1lem5ndWZqV3ZrWHhMYkRFQ1pR?oc=5",
+      "published": "2026-12-30T20:00+08:00",
+      "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "美股",
+      "title": "量子末日逼近、AI駭客出擊：華爾街瘋搶「新一代資安股」護網路命脈 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlFjeVE5blZoVURjQlJzbjdkTVBJSVJFTmxxQVpmdTRjZ1FzMDFLbklORnNUbWJIZnpXb1hfWEdOem1KeVVxSTZTenRtWVN5Q0JoVU4tbldmZTlzWDBOcW1tcmNSQmlKbFpRMThMS2dBV2piLVo0czRaTXBUMFRrUkp1bld6cXRaY2VnYkdn?oc=5",
+      "published": "2026-12-30T20:00+08:00",
+      "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "美股",
+      "title": "【即時新聞】分析師點名微軟(MSFT)等5強！AI雲端訂單達2.5兆美元，科技股看旺至2027年-川爺講美股 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVHpBQWJMYXRlY1FaYkhuM2lRM0VhQ2lCUTdDaXg5NkVHRFhLalJOYlhFdURHY3RRdjhBUkZ0UXk3OFlDWFloZFBQWE9LTzdRQlBZeEpaMElia2hCakxIRmhOR0h4OXZQSy01MHNEeUpya0RLWWhEMjdqenk5WWdkVVBOMA?oc=5",
+      "published": "2026-12-30T19:54+08:00",
+      "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "美股",
+      "title": "【即時新聞】CF工業(CF)大漲逾14%，美債殖利率攀升壓抑科技股表現，市場觀望聯準會紀要-川爺講美股 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdXdYMF9fSXhKZkQtRTlocm5ZQ0xvZ2xIcUZwaVlscndDTnJHRzE0NTg4Y2U2R1RuQVZLVlNlOVJXbEI1MUpwTzZSQUh0bGp0VEhaTDExbnpzTExjcFc2N3ZCUW9wOVBXZVE1NzFVMjlMR3BZLTlvZ2h0bERXdjZXVXBKNA?oc=5",
+      "published": "2026-12-30T17:52+08:00",
+      "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "財報新聞",
+      "title": "國巨Q3 EPS 5.83元：營收創高，本業獲利成長更快 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uVlVPTzEzLWNXZi13MERjdVFVRGFldEpmMVhGY2xhU0pJQ3haci1YTDhNZEZkdms1ekhXcDdRdlQyY29TdGZLenF0czh6Uk5JUzBzY1pad3oxNGttTzBBRUZIU0pwdw?oc=5",
+      "published": "2026-12-30T16:44+08:00",
+      "publisher": "口袋證券"
+    },
+    {
+      "market": "美股",
+      "title": "【即時新聞】川普限制中國獲取先進AI晶片引發擔憂，美股期貨平盤觀望FOMC紀要-川爺講美股 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbGNYV3VHci04Tk9pc1NFX3l2QnZzN3pUSlNycWJwMzBlU3pQWFU3X2hSVG9wbFB0NWRsaTRSLTdWcjRLek9jYy1iTDNJc3VIdGJ6TFRkQ3hOOXlqM0RfN0NTNUF4RDdTc2JBcnZUREpfQUdoSVF2UVVQZ0xfZkZuTTROZw?oc=5",
+      "published": "2026-12-30T15:54+08:00",
+      "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "財報新聞",
+      "title": "Micron vs. Nike 財報解析：87%毛利股價回檔17%，大中華崩32% - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04UGgySmxETnNlM2ZpVUxwS3JhSlM1dDZCN3ZuVXFEU3VMZ0pSNE81eERud1NRX2tidkFBeDh4akhLTm1pUjdXQ2ZRZ21fazJDMFExanRjVUxZc0JiTFHSAWNBVV95cUxQUmVpRFYzZTY4TnRhN0ZIc0FvRUpYR19fcUI3anQ5d0tBRWJ1ZEVXaS15QjNNUTFIMkRMdENlNzFESXg2STlxbkZESjM2bmRZYmdKRHNRUFZjbE9VNlJuVUNIQjA?oc=5",
+      "published": "2026-12-30T15:14+08:00",
+      "publisher": "vocus.cc"
     },
     {
       "market": "台股",
@@ -44,18 +93,11 @@
       "publisher": "商傳媒 - SUN MEDIA"
     },
     {
-      "market": "台股",
-      "title": "全球經濟指標 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MWDczb0VIbE5YVlR6aDRlcDBqNlhFWUNZVndjczlpX2xNUmt3WTVsQXhEbmFEUGVGVUR4YjNLUTdlUUl4a3ZmTnNRWk1hSjFf?oc=5",
-      "published": "2026-12-30T05:40+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
       "market": "美股",
-      "title": "美股盤中／那指跌破25,000點 輝達跌1.5%、美債殖利率走高 - 優分析 UAnalyze",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wX1h6b2hpUkozb1FWb0tkbDRFOVhqMjJ4NTNaS0E4NGVqOWdqUEJLVmx6WU43SHc4cFQyWEJzS0ZZYkpKcVBQekg4bTJiSXhhSDF2RGlB?oc=5",
-      "published": "2026-12-30T03:53+08:00",
-      "publisher": "優分析 UAnalyze"
+      "title": "【即時新聞】Cogent(COGT)新藥迎FDA審查，聯準會公布會議紀要前美股收跌-川爺講美股 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRXB0RW5naWFSZGgxR3JNd0VodU0teVdjN3UwV0ROZDEyelg5NUN2ZGdGc2V1LXBLMzJoaFREMXdfeG1fS0YyNFMxRTJFcFRxN1VmSTVHbXZjeS1MblZVc2x4N0hsMHpFYjFYWFB6a25UZi0zMGRkRmdobDI4azVWWG5yVQ?oc=5",
+      "published": "2026-12-30T05:52+08:00",
+      "publisher": "CMoney投資網誌"
     },
     {
       "market": "台股",
@@ -83,13 +125,6 @@
       "title": "防中國出口限制斷鏈 Greenland Mines呼籲半導體業分散稀土採購 - 品傳媒",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5uVzNOc3lWeVVwQ3FoODNEaVJYUkVJeG1RSHhXaDBlY25rQTZVUEVFb2hxNHBjbnlzQktmSTNSZnNBeGZScFdoQ2MydjdhWTQ?oc=5",
       "published": "2026-12-29T15:37+08:00",
-      "publisher": "品傳媒"
-    },
-    {
-      "market": "台股",
-      "title": "銀行聊天機器人退場 金融業加速研發具帳戶權限的個人化 AI 代理 - 品傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KRmZKR3JyQ3ZUQ1hKYmtRcFYtYVhYenJCb0c0bHJ1RnE5LXhZcXJVdTh6SWtaTkNNX3hSWWVhTFdOTXd1aElNWEVMejRNNGc?oc=5",
-      "published": "2026-12-29T15:28+08:00",
       "publisher": "品傳媒"
     },
     {
@@ -136,13 +171,6 @@
     },
     {
       "market": "美股",
-      "title": "法人觀點：大摩揭明年美股兩關卡，Fed春季前恐連升息，AI巨頭面臨現金流大考 - 富聯網",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWZPc3RUTWRyek5MMjlGTm11ZTVzWUxZREdKOEJSZUl1Tk5hSnFoak5xN01IYUx2b0MyM2lRRk9GQ3F0Z2QtNXo5M0o3NGFrSDA1cENkcnE3dHpHSUJJQ2lfM01Pdng2R2ZmcEpoVVZDS0M5SkNYQThpd2dXVnpqTjdEeTdLZjJj?oc=5",
-      "published": "2026-12-29T08:19+08:00",
-      "publisher": "富聯網"
-    },
-    {
-      "market": "美股",
       "title": "空襲古巴沒嚇趴美股！華爾街緊盯這四大風險 耶誕行情反彈恐面臨大考 - 鉅亨網",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85Q2ZybXhNNDhMaC1waHZ5NEV3aHJ5QmF1bDFTQ0wxYWVneHFOa3VTbFpheE1fM0RSNHZQNWVYak9XdXAtOWM5X2RiZw?oc=5",
       "published": "2026-12-29T08:10+08:00",
@@ -150,10 +178,10 @@
     },
     {
       "market": "美股",
-      "title": "回顧2026：影響加密行業的十個關鍵大事 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5UE5kcEk0SzhFUTcyQU40alpHcDk3RlJhb2dYQ1ZUeUhuT1dXQ3l1NGVWamlremJ0LVRJUTk0ZF9QMjB5N0JaeEM2ZXFING8?oc=5",
-      "published": "2026-12-29T00:34+08:00",
-      "publisher": "鉅亨網"
+      "title": "【即時新聞】川普晶片禁令恐推升通膨，聯準會轉鷹威脅道瓊指數(DJI)小跌0.1%-川爺講美股 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdmh4dEp1WVFNbGpCWGVBMVdHTWh0ODdmOWVONldHSFQ3QlRFR19IdmRzdklNVVNkbG1lMmx4d203ck5RWkFoa2tuNk1ZTU9hcHdjelk1U3AzcV9HSVoxejZBVkM5OG1WS2tJOVJ3clU1NG5hUHZmRXdubXdOVlVVei1uWQ?oc=5",
+      "published": "2026-12-29T07:58+08:00",
+      "publisher": "CMoney投資網誌"
     },
     {
       "market": "台股",
@@ -171,13 +199,6 @@
     },
     {
       "market": "美股",
-      "title": "華爾街樂觀看2027年日股 分享三大投資主軸 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBteGJPbjNrRDI0NUp6VGlHUkwwS0NqMXYxOFFVQkt3WnFsdVVhZjZ4aS1PS0wxODNVNV9qb2J4SWJMZ2cwNkwtelRwYzYzZE0?oc=5",
-      "published": "2026-12-28T17:10+08:00",
-      "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
       "title": "【即時新聞】AI預測2027年美股！亞馬遜(AMZN)恐裁萬人，輝達(NVDA)財報佳股價卻跌-川爺講美股 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWlZWdDJuZEc2NFRqNUVYc3JVUE9HSTVnRXZ0N0RkdTNzdGEwdFBhMGFWY1dBRno5cWNWeXpPZUZ6T0M4UmUtdk4zaDUzWXlrdzhiVkhwRnJFZEFKRFh6OEFnMkprU3FES1hMYWZOeXppOWQ3MXRYRFI0ZWVyem5kRGZITQ?oc=5",
       "published": "2026-12-28T16:52+08:00",
@@ -189,6 +210,13 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lTmRNTjBYbjdGVkxwbUpNUXU3NEo4TzlXM3FoOG5aSnpLeXVHLUZBY2xLUTFJQm5kVmtJclJxbmFUM0ktZXQ2WTkyNzVpV2NwS3Rod3Z3?oc=5",
       "published": "2026-12-28T16:00+08:00",
       "publisher": "口袋證券"
+    },
+    {
+      "market": "財報新聞",
+      "title": "南亞科營收首破400億！力積電漲停領記憶體股同樂 華邦電法說6日接棒 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZWMjlNRHYyTk1mUzFYeFZRM3dVNExkOTlqYmpWbVRrSjlHOXlwTzNQVGlnd3hoYVhQNExDaG9fSXJrTF8xdUhrZVVrWURYeFdudFJ5eURfTmVrWEVubU5CSl90T2JxRk5hVUtPbWstaERKeTd1Wmo5dERVc0RNUjg1QTBIUdIBX0FVX3lxTFA2RWZ0bnVOMTBqM3YwYUthcmJSODJMa3VFR3pSTUF4VTJhaDhkaGphTjloUGh3clpQVFp6U291VXVlRkREYVUzOUU3VHRJd1JvNWYzMVdLQ1I3aDlJVEZj?oc=5",
+      "published": "2026-12-28T16:00+08:00",
+      "publisher": "經濟日報"
     },
     {
       "market": "財報新聞",
@@ -261,13 +289,6 @@
       "publisher": "CMoney投資網誌"
     },
     {
-      "market": "財報新聞",
-      "title": "南亞科營收首破400億！力積電漲停領記憶體股同樂 華邦電法說6日接棒 - 經濟日報",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZWMjlNRHYyTk1mUzFYeFZRM3dVNExkOTlqYmpWbVRrSjlHOXlwTzNQVGlnd3hoYVhQNExDaG9fSXJrTF8xdUhrZVVrWURYeFdudFJ5eURfTmVrWEVubU5CSl90T2JxRk5hVUtPbWstaERKeTd1Wmo5dERVc0RNUjg1QTBIUdIBX0FVX3lxTFA2RWZ0bnVOMTBqM3YwYUthcmJSODJMa3VFR3pSTUF4VTJhaDhkaGphTjloUGh3clpQVFp6U291VXVlRkREYVUzOUU3VHRJd1JvNWYzMVdLQ1I3aDlJVEZj?oc=5",
-      "published": "2026-12-27T16:00+08:00",
-      "publisher": "經濟日報"
-    },
-    {
       "market": "美股",
       "title": "標普500 2027目標價9000對7000點，華爾街分歧2000點還能追嗎？ - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hQkFlTXV5RDBCR0tRU2g1V291YmJaNVMtNzV2TC1fNU83MkRMQko0N1RzMjNiLU1CcmFXSlhic2lvWldib2VyUkxaMEtDZFlDTWhYNkk2aHRVaDFyTXfSAWNBVV95cUxQRi1TbjhLd1dmbS1CN3haRV95UHdIWG1iVW93QmVqNGVMMUtMRGJSdDdLLVY1QXBoZ2JETnA2c3BwMnA5T0RlSXZ6VmZ6UzZtRERUdUFrcGZVcmJZaGlFOVlVYnc?oc=5",
@@ -338,25 +359,11 @@
       "publisher": "CMoney投資網誌"
     },
     {
-      "market": "美股",
-      "title": "【2026-12-24-美股盤前】休戰延長難掩通膨黏性，薄量反彈下的平安夜半日市攻防 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrR3dxVzRvWmFPeUdyS28tZE1WZGQycl83S0EzN3pjTDg4UlVCTTZrbXd6OS01dFJNTENXNnl1WmpLYUtyekExSjdJa1FtT0FQU0pFZmVFRllpaVBvc0HSAWNBVV95cUxQeXRENzUzWm55WUkxM1l3MkhaV1F2NS02OVJTVXg5c2VNZ3pNV3BNNjhNTG5oSUtiWEZ3RkYyTVpHSjR4ZlBoSjIwRzBHMWZtemhVdEdvTWVXY1dqYW1XTVRBUm8?oc=5",
-      "published": "2026-12-24T18:16+08:00",
-      "publisher": "vocus.cc"
-    },
-    {
       "market": "台股",
       "title": "財經新聞週報｜本週台灣、世界財經新聞整理！重大新聞事件懶人包！ - StockFeel 股感",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRW9mY3VBYVNzMFRMYUU2aXdzRkF3QmJweEx6SEQ4d1VUbTVTRVhuM3JJZW5sT1A4bC1qcDdRRms1ci1qc181VDFxNnZGWEhUNkh0bVBXX0N3UUFHLWg4Y3dTWktBcVJFeUhBZ0pUTS1xNmNkdThVaHdZTHlBSVpGdGZrOGRXUnBIYmRYNWZ1bFFzYkwxcEYzanpXNkZHNTF6OGFnOEdJQmRxODYzT3IyS3dzRmJTTDN5bFNxX0o3ZHhiSEJ3VmlrSFhUUTZjeTh3OEhtcmRNQQ?oc=5",
       "published": "2026-12-24T16:00+08:00",
       "publisher": "StockFeel 股感"
-    },
-    {
-      "market": "台股",
-      "title": "台灣水泥 | 1101.TW 股價走勢與即時報價 - BigGo 財經",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XRi1DWDFBUGRrZWotNUFwN19fM0hTTGFMb1J5TjVJV1BWMFFwc3RiTENPeXBkX0NvUGFXejE2UU16OGVVRm0wTWRZSGs4dHhoemZrMQ?oc=5",
-      "published": "2026-12-24T16:00+08:00",
-      "publisher": "BigGo 財經"
     },
     {
       "market": "財報新聞",
@@ -378,77 +385,23 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mWFpFYzhOQlRLbDM1VWkxLVBWRW9WMW5LWXZsUXJWZWFuZERQYWE5MXBpcy04Nm9OY2Flem1zV0pVbGZOUm5fUHdXcVpVcWM?oc=5",
       "published": "2026-12-24T05:53+08:00",
       "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "【即時新聞】Nike(NKE)突然終止杜蘭特19年合作，美股午盤科技股遇拋售壓力走低-川爺講美股 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSFNibGZVNWEwaW55SEUwdkh2TnBuYWd6d2pYRy03cjhqemMyMS0ybGphME55WUVLRC1YekRrUTdBdDNTbTlYblVaeHFmZE5ObG5Da1V6NnEyRzg5Y194X0JYcVctOFktT0JXTzhxaFpRdDdNb3U5aUIySUdTZnFvV1VBNA?oc=5",
-      "published": "2026-12-23T23:58+08:00",
-      "publisher": "CMoney投資網誌"
-    },
-    {
-      "market": "美股",
-      "title": "【即時新聞】AI科技股逢高賣壓出籠！Quantum(QMCO)重挫近9%終止6連漲-川爺講美股 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbDVsblNBU3hYTV9jQnRXWE9LR1pJbllmdV9FZjlpVV9DYmxtQTRRTUVEcklWN2k5M0ZOTlRTWEFDWlFFcklhR0ZPMVZpdmg4S2JOVzVmcEVXYjhrR3EwNlozWGxiNDlUTkg2VlE2dXpnX3N1UDlmY3FaZ1JnSzlVWGl5MA?oc=5",
-      "published": "2026-12-23T23:13+08:00",
-      "publisher": "CMoney投資網誌"
     }
   ],
   "events": [
-    {
-      "symbol": "1103",
-      "company": "嘉泥",
-      "type": "台股法說會",
-      "datetime": "2026-12-30T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "8105",
-      "company": "凌巨",
-      "type": "台股法說會",
-      "datetime": "2026-12-30T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "4806",
-      "company": "桂田文創",
-      "type": "台股法說會",
-      "datetime": "2026-12-30T14:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "6205",
-      "company": "詮欣",
-      "type": "台股法說會",
-      "datetime": "2026-12-30T14:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "9946",
-      "company": "三發地產",
-      "type": "台股法說會",
-      "datetime": "2026-12-30T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
-    {
-      "symbol": "1776",
-      "company": "展宇",
-      "type": "台股法說會",
-      "datetime": "2026-12-30T15:00+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
-      "source": "TDCC 公司投資人關係整合平台"
-    },
     {
       "symbol": "8080",
       "company": "泰霖",
       "type": "台股法說會",
       "datetime": "2026-12-31T15:30+08:00",
-      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=20",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
+      "source": "TDCC 公司投資人關係整合平台"
+    },
+    {
+      "symbol": "2408",
+      "company": "南亞科",
+      "type": "台股法說會",
+      "datetime": "2027-01-13T15:00+08:00",
+      "url": "https://irplatform.tdcc.com.tw/ir/event/list?lang=zh&max=20&offset=0",
       "source": "TDCC 公司投資人關係整合平台"
     }
   ],
