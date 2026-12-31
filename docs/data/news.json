@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T00:28:23+08:00",
+  "updated_at": "2027-01-01T04:22:06+08:00",
   "news": [
     {
       "market": "台股",
@@ -364,13 +364,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQcWJKeVdtTWpfNkQ5eU5tMFo1d01qdVhKZ3lteWFfcmFNNkNMSWZSb2VwbmFHZmVGc1JhM3Q4Wmx5czNVY2JEcXRucm82dWJTS3h0MmJ2b0xEMWtwZDB0ZFEyN1RDTDg2aTEybVhlUzRWNlE5RVVsZ3V0NDJkM3JmZHM1cmpFSkNHeTl4bTBwdUp3SVl5NFRSUGdsUFllaGtUbHlJcGh0ZGRkV00yU2UweUNVX29UaWhvVndLT20yWTZ2TGdWenoxT3k4Ti13SVloYjhCdUpRbXZrWXZ3R3hFXzVKYks1ajA4cGtkajNMT3libGxPOHZDRFVUTHM1OHR4WjlxN1R0dFhLeWxld3VmT2JxMHdEQUVzM3otejY0ZHd6Ti1IdHYwYXBWaFlPcVI3aVdRaHcxQk8yVXNuSFR0RUdNWldZTVdVVl96bEZKMWZ2bmhTbGF3SEs5SlBmdVdIQVFxWUNsWG50M0FYYzl0d05VdWFBUQ?oc=5",
       "published": "2026-12-25T17:23+08:00",
       "publisher": "Yahoo股市"
-    },
-    {
-      "market": "美股",
-      "title": "【即時新聞】美股迎聖誕行情標普500指數(SP500)連兩週收紅，AI概念股反彈帶動大盤走揚-川爺講美股 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONmJJeFFjZ3ByWl9IVVg4Sk9nT3Z0RnBvWkFXUDl6NVR6WmdOLWRsX3ZsYWVQTVJRTTZacDJhTTRMMk1OaHRtSDFGc01ublF0SjhVLUEyRENmX2pFYW0yOTEyNXVZZU5RcEhqLTJfeHV3Z25yWE50OG5QVTZpeFZqZjB2OA?oc=5",
-      "published": "2026-12-25T02:52+08:00",
-      "publisher": "CMoney投資網誌"
     }
   ],
   "events": [
@@ -391,6 +384,10 @@
       "source": "TDCC 公司投資人關係整合平台"
     }
   ],
-  "errors": [],
+  "errors": [
+    "台股: HTTPError",
+    "美股: HTTPError",
+    "財報新聞: HTTPError"
+  ],
   "notes": "新聞為公開 RSS 摘要連結；法說會時間以主辦單位最新公告為準。美股未確認的財報日期不會推測填入。"
 }
