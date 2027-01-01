@@ -1,13 +1,6 @@
 {
-  "updated_at": "2027-01-02T00:45:04+08:00",
+  "updated_at": "2027-01-02T04:38:37+08:00",
   "news": [
-    {
-      "market": "美股",
-      "title": "別怕「死亡交叉」！美股悄悄亮起買進訊號 專家點名2檔被忽略的AI受惠股 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aUdXNjdBTnNrMUtzMTVpcDhMWnRIQXVjNWd2TElENmJCYUVqOHVpTTlENG9RVDBOUUZDVUVGT1RJdHdZbjZCR1pZbV9YTXM?oc=5",
-      "published": "2027-01-01T20:30+08:00",
-      "publisher": "鉅亨網"
-    },
     {
       "market": "財報新聞",
       "title": "大立光（3008）法說會 1/7 登場：毛利率、營收、業外三大重點 - vocus.cc",
@@ -45,10 +38,10 @@
     },
     {
       "market": "美股",
-      "title": "AI狂潮下的人力寒冬：當華爾街押注效率，科技業員工成了最大變數 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYkZSdUFxa2Frcml1bWNDQmZrQTZPZTNfbEQ3MHplVWxsdHhOYXp5SHF2bWtrRE1CV1lPVHFxckhOc1NJLW9pTnZfVDJZNEVVSDNBOHExMDJLNVZlZjFhVGc4LU1DWGNzR2NzZ0pWMjk0eE01U241YzVQcVRuQVRXcVhWQTRpdkJHZEEwVTJ3?oc=5",
+      "title": "AI狂潮下的人力寒冬：當華爾街押注效率，科技業員工成了最大變數 - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjB4X2p6WDNfWlJZOGpfTm0xU2tnNFRuMVB0VmtxZGZyeDEyNTRrbFJEY24zeHlfQzF3YUg4TWNzZHloR3JLQnBSV19sZ3JiaTI5NTB2bWtreGMxdDhmbThkSW5LS1dMbDhiT1ViNGpfVDBiMl9BUWpDTEVXYTVVX2RYcjNnX3RUelhJaFd2RWFrRFRR?oc=5",
       "published": "2026-12-31T20:00+08:00",
-      "publisher": "CMoney投資網誌"
+      "publisher": "美股放大鏡"
     },
     {
       "market": "台股",
@@ -56,6 +49,13 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TN1F0LTBmdnNQTDlRTUdzUXBHYlZjc204YjVvd2dVMDVoazk0S29kbU9DN1RFc2ktLV9VYXBWaFl6T0hkcEdnaC1NZWJhQjQ?oc=5",
       "published": "2026-12-31T17:26+08:00",
       "publisher": "品傳媒"
+    },
+    {
+      "market": "台股",
+      "title": "今日漲停股｜台股開高走低重挫逾千點，資安軟體與電子代工逆勢突圍，金寶、零壹、康霈齊亮燈 1204 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxPamkxVXB3VTJmRFhSbzlSRk1fOEwwa2xFSGFUTlEwY0VCY2N0REJsTkpab3pIUTJoSUxoRDFUWk1pMzRBOU1fV0NqeW5Gc2paZWgyRjlNcC1UUk9jNGFNN3RhOUpLc25qXzhUVXVnVk1BVFVrb01NNXNqVE9reUU2a2YzSUl0TDJNV0h3U3lldGt5dHdUamVoTWVlaldVSHhsS3pCZnZnMjJnM0JVWXZmZWRjUG1acndvcEZ2U013Y1RVTXVvOHBidjgwajVQRVpwYTVCS1NldkVmZjR3dklDQ2hDeU9QVkptSFJoYi14ZktRdjlUT2tiZ0QyczlsTVAySmlJdENLeDBWa1FZN1prMFRCRzZaQ3RSVzdvTHl0N1N4Q3h3dTg4d195NmE1NFVSM3JKc1Jtb0pUZW1zZmNOOF95YlYweVRfYW9IcVN1eTl0VHVLY0Y4VmlHUmRWaEVXbWpMX3hiUnFGWXNmV3hxTktXVURBSGY2MVZkeS1NT3RyalM5ZU43WWU3dllqX3RMb0xGWlBrM1NRRmVGSGlVVFg5Z2RudnlmdTROSjQxZzRNWVNuUUw0SlZYaFFSS0Y5bjA4WUpMazdCLVpmcEpUVnNmUnV4T2hIc3FyQjJpaGxEanZyMF93d05QWWxQX0Vfd2NNdjBNaEFmdlc4NUE0LXQ0OVE2WHZROVZkU3oxYmNYajZsYURSbnozVWtrdHlZdjNWUVJTc2hnSjhLY3VoMDFhMmNISGljUUEwMElZM0piRm9NMHR1MTg4bzFSTTZsc2FpOVZwNA?oc=5",
+      "published": "2026-12-31T16:00+08:00",
+      "publisher": "永豐金證券"
     },
     {
       "market": "台股",
@@ -107,13 +107,6 @@
       "publisher": "CMoney投資網誌"
     },
     {
-      "market": "美股",
-      "title": "美股放大鏡 Forecastock - 掌握美股動態，精準投資指南 - 美股放大鏡",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUF6RjQzWnZibUVpa1o2RnI5UUhsUnI0QlJxZ1FESWJJMW80Z2E4bXROcVM0VkgwOGszWmUzRHBVTXd6eHhGMWZ5ZDFrUWlEWW4tS216REZLNl9Pbl8xWGFIVEZza21lRnZpV2x3TEx4M093Zmhha1EtTUl0WUI1MGVpSG56WUl4dFh4MmwwR1M0RFRo?oc=5",
-      "published": "2026-12-31T05:47+08:00",
-      "publisher": "美股放大鏡"
-    },
-    {
       "market": "財報新聞",
       "title": "(6205)詮欣法說會 2026/12、詮欣財報、詮欣展望、詮欣財報投資亮點 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HeGcxUVJmTGZFMWhTWXFKeGs2MGo4eXZOemdUXzZnTDZMakJUR2J3MnhMdnRtN3FkSnVNRlBuaUpRUjVLc0dZRHlOMTNzN2U2NXRnSnVKSm9DeWsySnfSAWNBVV95cUxPTTNmMDJaX0pxdm1RcUVUV1c3c09NeFpGTkVZLVBCdmdRUWJQMmpQZ1hDQlQ4OFcyOEVGZkFkdDZmQ1AzV2I1Zzk5TlY1UkxrUEYwRWhhWEdKY0tPek9ncktEbDA?oc=5",
@@ -129,10 +122,10 @@
     },
     {
       "market": "美股",
-      "title": "AI 股「超級循環」失速？從晶圓封測到華爾街交易，看資金如何在科技風險與殖利率誘惑間重新排隊 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT1VxbVlTNjA3cW1BRkxGSDhVakNBVG9RSV9GSE9ZQWptMUtlQW1tREFETS0waFdwazRKZnVkMEk1MkZIZ21oNlF5eV9nN1pPUGptUnJpTVRoekUwZDVNWlExT0JmTW4zZUI0Wk5VbG9Pc21IMjY2WkpGUS1lem5ndWZqV3ZrWHhMYkRFQ1pR?oc=5",
+      "title": "AI 股「超級循環」失速？從晶圓封測到華爾街交易，看資金如何在科技風險與殖利率誘惑間重新排隊 - 美股放大鏡",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZlJSNUkxSk8tS2ZZVEdobWZKNl9zWlh5Y3hFb20xZDRBU1lsaG5NRTk0UkhjV2xrZmhrd0MzakhXM3B3YjJJWDhSdks1WDkwa0pHVU0yZTcxXzVZOUhUMVdhU29faHVUUTUtNTI1X1ZoX25VQ1JieDlUaHo5MUZyWjNCV0s4dzJlbWlMLWpIZms3Y09H?oc=5",
       "published": "2026-12-30T20:00+08:00",
-      "publisher": "CMoney投資網誌"
+      "publisher": "美股放大鏡"
     },
     {
       "market": "美股",
@@ -161,13 +154,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uVlVPTzEzLWNXZi13MERjdVFVRGFldEpmMVhGY2xhU0pJQ3haci1YTDhNZEZkdms1ekhXcDdRdlQyY29TdGZLenF0czh6Uk5JUzBzY1pad3oxNGttTzBBRUZIU0pwdw?oc=5",
       "published": "2026-12-30T16:44+08:00",
       "publisher": "口袋證券"
-    },
-    {
-      "market": "台股",
-      "title": "證券櫃檯買賣中心 - 證券櫃檯買賣中心",
-      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE0xYS03SUFUbmpvMTB2aEk3ZEN4R2k2UTBtS3pwSy1aZU9VYXFIamt0dFdVS1VMV1ZXQWo2eQ?oc=5",
-      "published": "2026-12-30T16:00+08:00",
-      "publisher": "證券櫃檯買賣中心"
     },
     {
       "market": "美股",
@@ -205,11 +191,25 @@
       "publisher": "vocus.cc"
     },
     {
+      "market": "財報新聞",
+      "title": "📊 2026-12-30 台股盤前早報 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xdzhOWGoxa2IxNnI0dlpSX1A0R1lFN0RmR29vLXl3MHc2WEw1S1p6dldZNGgyMXM0YUxacUNqU2k1WHBkMndPVTBqdUFERG1zRnV4cWVEU1hRVjN1Q2fSAWNBVV95cUxNdGtVaXNHV0VNZHlwSFdvblBCWjJwNlNZMWtGdXp4czlmSlBHWUYzSTVrOTR2cHBiZUFNRmEwZjRtdWpOWUhWU0RZaUV6VHJOSlg0SHlEdjlYMjBmYlRSaFhpNmc?oc=5",
+      "published": "2026-12-30T08:30+08:00",
+      "publisher": "vocus.cc"
+    },
+    {
       "market": "美股",
       "title": "全球財經早報｜台美股市分化，AI安全與監管成為新焦點 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xd2RKNDZmWmVrX3NfRGJrMVhTdnZ5SmRBWjB6TzYybC14Y3c5X1ZLVExscE5fU3hpMjlDNXJORTYzdkEtUjJLRjZCZ1NnTTgzTkEyaGZLbnhjMDl6MmfSAWNBVV95cUxNa1BSZ2ZHQW1VVUp4VU9nTlUtT1JGRlFHOXJBZ0dyOXNXd2p0Z1Z2OElJanRCS210RFpuR3paMnF3ZFd6b0RYUVBwbkhXeC1vOWdDVFNWNzlFTWRRSF9IaWEzMU0?oc=5",
       "published": "2026-12-30T08:12+08:00",
       "publisher": "vocus.cc"
+    },
+    {
+      "market": "美股",
+      "title": "美債殖利率衝上 5.1% IonQ 盤前大漲近 6% - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxORzYxY2o4Y0h5bmZDRTJna0J1RlhfRlAtMll2c1o0MEFiMEJOODJfQmlqTGx3c094T2xoRkl4eTlDejExWVJjOVdmLVp3NGt0aGJZQmJNSkdaM2VqLXRMbEtiWGJDUmsxYTFwWUJILVFYanlZZkoxTDl6NmpaUi1BWGdIaE5PVEk3c3JySm5HVzVIRGhEVXFwMWtXX3Y5NVRpS0RnVWdJcmtWcGQ3ZlplNEx3TVZlenVScWpvQ0JXYlJMOVM3SjVoNUM3MTVzaHlpa3ZoNjE0Zldwd3pQRWpuVWFaS1BRbXdNLS1Sa2IxLU5RUFFZMnF0MjQtVVByRnYzbXBYcENCWXNIcGJ2WWR2SzdR?oc=5",
+      "published": "2026-12-30T06:46+08:00",
+      "publisher": "商傳媒 - SUN MEDIA"
     },
     {
       "market": "財報新聞",
@@ -229,8 +229,22 @@
       "market": "台股",
       "title": "台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNM3lPTXVOWThPWFp1dFJGT0dMUElTQS1HOC1iN0wzZmJ6dVVvMngxeVhVdHF1QV9pS1FQZW1EX1h0aE1yMFlrQlNxQzZ1WHR0MHQ1Slh6eDg5UTRwajRQMlM4WjFJWlVldG0td2pzQ3hRc0hQTW8zaVc2VkdSRXdIMU1rMkRFQzJkNHg0QXk1QmNCNnJveGFOZEdKb2JkNDYxb0twWGVhSkdRbHhUZk9fZk5GNVNjX0oyWlJ4anZzLTg5a29lbWlCWUxwcDZ6MnA2YTBXQW90VGdYMVFkNFBYa3BYdnhjNVNNclhVZWVEUzV2QzFJSzQ2WEhDVF8wdG5DUVZyb1FYa3lUNElsYjZHLUZmcm1iMlViZS1fNWlxNDZJTGw5NThRNEtfdkZ3QWdQX3Y5WmZmVEdIak5GZVFrVmx0M0N1RUM1R2d3c0JueXRlRGozcjdzRWZrV1pEU041aVBFcTlZWVdMcnc2RWgyZ1Q1bUVMWXdYdEMwUlNuMmFMUXMwX3g4OE5RVGV1YUxvaWJxVHNBOVkzZGYwSmc?oc=5",
-      "published": "2026-12-29T14:54+08:00",
+      "published": "2026-12-29T15:23+08:00",
       "publisher": "Yahoo股市"
+    },
+    {
+      "market": "美股",
+      "title": "美股牛市暗藏隱憂 華爾街資深投資人示警企業獲利恐踩煞車 - 商傳媒 - SUN MEDIA",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQQVA5VVU1el9XY1Z3Skp3cDNaWk92QUxkb0gtMTNTaDZFbWpORkM4Mm5keXA4TUM1ZnhJZnhFWWR5bmN0VjlLMmN0R2FjX0xZZURqTzlMMk1JUXFONnBUWUVoUl9jbkZndHU4UFpJNU5COFBBZ1Zvcllicmd1aDZKWkNzaWdoTV9Pb2sxUldtNk03d1pScjBnOE9ZUWp0dkpCOFVlVmg5QWZXZmVXTjRPTjdJZHFPMnJyWnNFZDhIeGVGcFNvNERGMDlRVDdqdXdFRlVxMDE4Q1dWR3lzdjdlaE9RdkhqWm1DaG91cnpwSnNXbXdmVjlJQzZmc3o4RjVzOERUbno3QkpPem1feEFaNEw4VnlvbGl6RDJETTJGVU0xeUF0R1BkUXd5VDJIb2Fpc01pVUJfRjN3VlFNdGs0VFI4VzZ5Z3JrcFNYR3dlS0J6OU5XYWV1WUJaSzQ0ZmRzT0N3ekhoNFpYTWxPNzdQS2dfYVlNd2N2cWlQV3VlVnExYUVOQ3RiRjQ3R1p3NWk5SmJwV29td1ZjU3M?oc=5",
+      "published": "2026-12-29T14:29+08:00",
+      "publisher": "商傳媒 - SUN MEDIA"
+    },
+    {
+      "market": "美股",
+      "title": "美股日報｜費城半導體+0.84%，晶片設備與應用材料板塊領漲，比特幣ETF全年凈流出75億美元，創歷史首年負流入（12月29日） - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KR0xLWk9rM3B5MHNOSERsWWF2TkxsSjZDWllpNWVnaFktVEFCbW5QbVRZRDhOOF8zVU1ENzNuN3VMMHlaamxVVjhMUEwxdms?oc=5",
+      "published": "2026-12-29T12:00+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -266,13 +280,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85a09MaWstV0U3R1BfU1QyTlVzTjJhMlpKQVBpQXNhaWRNcTh0dlhIMVltNU1rNjlSYVVPaU1TZEZ4bm9LVlVBeUZQTXViMnBkNEdmNWJWZnB5WWhrT1HSAWNBVV95cUxPTDVvdllxdVFjQ0FwTDl2andPdmp5QTNBTlc1a2lrekE2X1FfTm01eXVURW00eFJtaFlXMGhZNDFUUjQ0MGxYRmtRY0lxZElldll5VHgybFJnMmd4MFNqV0t2MVk?oc=5",
       "published": "2026-12-28T18:18+08:00",
       "publisher": "vocus.cc"
-    },
-    {
-      "market": "美股",
-      "title": "BiyaPay美股觀察｜Anthropic創上市新高，AI美股還有那些值得關注的機會？ - 鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WNVJ4SzhaTVdObEhramprQzd1RnJGdlRjVkdsX28tNEVKcDdYZTJkRTdycHcxaWNONC03UGNsUlo0Rk9WU1RacA?oc=5",
-      "published": "2026-12-28T18:17+08:00",
-      "publisher": "鉅亨號"
     },
     {
       "market": "美股",
