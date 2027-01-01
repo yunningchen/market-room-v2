@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-01T12:13:33+08:00",
+  "updated_at": "2027-01-01T15:02:46+08:00",
   "news": [
+    {
+      "market": "美股",
+      "title": "輝達創2022年來最差年度表現 華爾街看好2027年強勢反彈 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xQnl5NkF0RkZLd2JOQ0NEQ2lpUVY5OTVGQnJuR2tJMzdVanJmU0ZSNnFwNkFOZENIUGpwM004VzJPbFpHUE9UZzl4VWkzSUE?oc=5",
+      "published": "2027-01-01T12:25+08:00",
+      "publisher": "鉅亨網"
+    },
     {
       "market": "美股",
       "title": "2026年，美股到底發生過什麼事？2027年還有上升空間嗎？ - 鉅亨號",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80NXQzODBkdHg5YjRlYzRVODVEWjRGclFEdHphc2NvM0N6TVNLRHJYYVBSTXJFX3hybjhXM29NTVR3NkJrTGtRdQ?oc=5",
       "published": "2027-01-01T10:01+08:00",
       "publisher": "鉅亨號"
-    },
-    {
-      "market": "美股",
-      "title": "美股喵日報｜2027.01.01 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03Smw0VnoyRXZTSzhtcE5YdF9YcWR4bkw0LUZfRk85bVVZM09WUkV1aHdnUjhPZlJIX0JxUFBwYXVaTWlWS2FKeWdjeWhBR0c5bzZBeW1Gc2NHejRpaVHSAWNBVV95cUxQc1pLZE13TWhtNC0xZmRjcF9PaFJsQzZ6UUpscUZPRXVKNnRoaUYxNnlGQTQ0c20xZ0RoX0NqMklLNDluZ2dSb1BhWlVxZngyTmtxaFE4MnE5c2tpZFNPSjJvS3c?oc=5",
-      "published": "2027-01-01T08:35+08:00",
-      "publisher": "vocus.cc"
     },
     {
       "market": "台股",
@@ -44,13 +44,6 @@
       "publisher": "CMoney投資網誌"
     },
     {
-      "market": "台股",
-      "title": "2027~2030台股資安產業深度分析 | 陳學進的貼文 - 鉅亨號",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzdFpzaXMtdEl4S3BLc21HQ1RyaDlwbnpMcnNaTlhkQ0dWMzlTbWlHaEtCQS1Nb1dCTks0SGtYQVRaR0pZM1Rzbg?oc=5",
-      "published": "2026-12-31T22:36+08:00",
-      "publisher": "鉅亨號"
-    },
-    {
       "market": "美股",
       "title": "AI狂潮下的人力寒冬：當華爾街押注效率，科技業員工成了最大變數 - CMoney投資網誌",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYkZSdUFxa2Frcml1bWNDQmZrQTZPZTNfbEQ3MHplVWxsdHhOYXp5SHF2bWtrRE1CV1lPVHFxckhOc1NJLW9pTnZfVDJZNEVVSDNBOHExMDJLNVZlZjFhVGc4LU1DWGNzR2NzZ0pWMjk0eE01U241YzVQcVRuQVRXcVhWQTRpdkJHZEEwVTJ3?oc=5",
@@ -63,6 +56,13 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSURiRDRhdFctcC16VktGeUxUZkE0SDJCdGJGdVN2VnlzTHoxXzJMSzhRbG04SVdGNW5MUUczZUJScWxtcWt0QS1UNVRjaGVYZXdzdFRhUXQtWnZrb3NvVVhSN1Y3WE5mZ3pRMS11QmpPWU51ZWduSlE2aTE0Sno0Zlpuaw?oc=5",
       "published": "2026-12-31T17:52+08:00",
       "publisher": "CMoney投資網誌"
+    },
+    {
+      "market": "台股",
+      "title": "2027~2030台股資安產業深度分析 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tVXpfVFBBT0FtVWVLNExQQlpiRlVkSnF5cUF3ZEE2RVpzaHlWbXNqMm5lRjBxV2pFNmpJUlllc1o3b1ZXaXVsNWE5eFBablk?oc=5",
+      "published": "2026-12-31T14:31+08:00",
+      "publisher": "鉅亨網"
     },
     {
       "market": "美股",
@@ -98,13 +98,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yWWNtNXZQZU84dTRVM0FIblJNTGpMZGp3dk5aZ0EtMWFjNVFWTkJMYXZPMlpBTFZSYktCVzlUcGZCVV9hcWgxRlgtTUVXNmM?oc=5",
       "published": "2026-12-31T07:21+08:00",
       "publisher": "鉅亨網"
-    },
-    {
-      "market": "美股",
-      "title": "〈美股盤後〉Fed會議紀錄曝鷹訊！道瓊跌近500點失守5萬點大關 輝達挫逾2% - Yahoo 財經",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPcGhXRFpCa3VJelZOWHRRVGt6dVZpb0pKRndkZk8zU3lEelVOR2EyeGdtUk02VTQ0OWh3WXhMTXh5WEpwaUFWbTI5Z3Y3WmtXd09scHl0WHJjSGgxcFBFZUlVa1J2bVBfakpURjluN2U1bEhQbXZUdTViTzR6OTQwa2tCOFFVMEF6ZklsX3pBWmRQcGRtT2doMWlfbjZHZTU0MTJsUnNtU1pwX3VwQ1pmV3FFeV96T2RNSExuRGFBWXFoS25jMlFSR055U2VjdHZNb1dtdzIxR1ZXT1BuODVSVWtvUXdaWnY0Ulk2bklxUWV4T0hvMnBwVkF3NFdyUDIwbHByS0NuVGF2aGRpbWVDU0VzY2Nwbi1Ld1Q1WXNQUndWb0YxLWczNjZvenFhU3N1N0VpQ1I3c0dYcm1FTGpDUkI4U1VkSEZQbXdtUXJsUEx2ejkzbHlqclFnb3ozLVo0VjNsemxFeDRTVXlXcUF2dTlUVjRiUGpJakhCM0RvdEhXOGNoSzFRNUxsQm1ja2E5VW1IbHpIXzhmNVgzaS05c3pEaFI?oc=5",
-      "published": "2026-12-31T05:56+08:00",
-      "publisher": "Yahoo 財經"
     },
     {
       "market": "美股",
@@ -283,10 +276,10 @@
     },
     {
       "market": "財報新聞",
-      "title": "2026.12.18_6695芯鼎_法說會筆記 - vocus",
+      "title": "2026.12.18_6695芯鼎_法說會筆記 - vocus.cc",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE55MHc1SlVkRV80cVIwVkR0eWhVLXhBMnJhRm5vNjJwSVJLR3hySllGdEJYNzdsZEM1NW5qcXdsUi1tN3FnVFhpcUpKYjhmemw4RlVuUUtnZ3Q4NmxjMEHSAWNBVV95cUxNUmJVRHMyQmFra25pR1UzM09GN09QOUtVaU5QeXBENDAyRXpsWk5lWmJHU2FYOXh5YUNhaEhMMzhhcW90dVdOVXVmMTZmX3cyVUlta2Z1QmctSFhHY3ROUXM4bVE?oc=5",
       "published": "2026-12-28T15:24+08:00",
-      "publisher": "vocus"
+      "publisher": "vocus.cc"
     },
     {
       "market": "財報新聞",
@@ -315,6 +308,13 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IczdPWndUMF9FRFVoajRCbkdvMXcycC12aTA5NDV5S1FvOGVrb2NFeE54Y2FmeTdnNGxfZk9UWGd6MHZsTktKeFNpZzV5SFU?oc=5",
       "published": "2026-12-27T21:50+08:00",
       "publisher": "鉅亨網"
+    },
+    {
+      "market": "美股",
+      "title": "AI榮景下的美股兩極化：指數狂飆、投資人卻可能被「燒到見骨」 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU09PNDlzNF92THF4RzczVUstX1RjOG52NWpQWGZRdzU5dnA1VmIzZEhkWjdhTTFmMzczTDBEVHB1R1NxSURUcnNPV3B0VUo3V1NhYnVIdmdiM01JR0tRQ09vX2Z6c3ZKcVIwM1I3RlNKVzBOTVNudGpvTm0yeGd2eVJqbXlkYjMxeVhjTUN3?oc=5",
+      "published": "2026-12-27T21:00+08:00",
+      "publisher": "CMoney投資網誌"
     },
     {
       "market": "美股",
