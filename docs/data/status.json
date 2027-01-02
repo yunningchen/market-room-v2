@@ -1,6 +1,6 @@
 {
   "market": "US",
-  "generated_utc": "2027-01-01T17:54:39.402186+00:00",
+  "generated_utc": "2027-01-02T16:44:55.909001+00:00",
   "candidate_count": 4927,
   "attempted": 4927,
   "successful": 4831,
@@ -10,6 +10,6 @@
   "history_written": 250,
   "stored_symbols": 6832,
   "fresh_symbols": 6828,
-  "elapsed_seconds": 1021.4,
+  "elapsed_seconds": 976.8,
   "note": "7-day retention is not a real-time freshness guarantee. Check each stock date."
 }
